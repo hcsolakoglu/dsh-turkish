@@ -19,6 +19,9 @@ servisini (`ctx.locale.addLanguage` + `ctx.locale.register`) kullanır: çekirde
 dokunmaz, bir istemci eklentisi olarak kurulur ve **Ayarlar → Genel → Dil** listesine
 "Türkçe" seçeneğini ekler. Türkçe karşılığı olmayan metinler İngilizce görünür.
 
+![Türkçe arayüz — giriş alanı, mod ve izin etiketleri](docs/screenshot-composer.png)
+
+
 | | |
 |---|---|
 | Kapsam | **91 namespace · 5.435 dize** — 5.257 çeviri + 178 bilinçli İngilizce (DSH 0.3.0-rc.2) |
