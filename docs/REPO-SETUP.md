@@ -6,7 +6,7 @@ indekslemesi (README metni) üzerinden gelir. Aşağıdaki ayarlar bir kez yapı
 ## 1) Depoyu oluştur
 
 ```sh
-cd /home/mithex/dsh-turkish
+cd dsh-turkish
 gh repo create dsh-turkish --public \
   --description "DeepSeek Harness (DSH) web arayüzü için Türkçe dil paketi — 88 namespace, 5.435 dize. Turkish language pack for DSH." \
   --source=. --remote=origin --push
