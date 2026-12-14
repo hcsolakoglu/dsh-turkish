@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Turkish interface",
+    "description": "Adds Türkçe to Settings > General > Language and translates the web interface into Turkish. Text without a Turkish entry stays in English."
+  }
+}

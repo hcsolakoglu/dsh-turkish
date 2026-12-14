@@ -1,0 +1,240 @@
+{
+ "slash.menu": {
+  "subagent": {
+   "en": "Subagents",
+   "tr": "Alt ajanlar"
+  }
+ },
+ "subagent": {
+  "loading.label": {
+   "en": "Loading subagents…",
+   "tr": "Alt ajanlar yükleniyor…"
+  },
+  "load.error": {
+   "en": "Unable to load subagents",
+   "tr": "Alt ajanlar yüklenemedi"
+  },
+  "branch.collapse": {
+   "en": "Collapse {label} descendants",
+   "tr": "{label} alt ajanlarını daralt"
+  },
+  "branch.expand": {
+   "en": "Expand {label} descendants",
+   "tr": "{label} alt ajanlarını genişlet"
+  },
+  "switcher.aria": {
+   "en": "Switch subagent: {title}",
+   "tr": "Alt ajan değiştir: {title}"
+  },
+  "tree.aria": {
+   "en": "Subagent sessions",
+   "tr": "Alt ajan oturumları"
+  },
+  "readonly.oneShot.title": {
+   "en": "One-shot subagent record",
+   "tr": "Tek seferlik alt ajan kaydı"
+  },
+  "duration.seconds": {
+   "en": "{seconds}s",
+   "tr": "{seconds} sn"
+  },
+  "duration.minutes": {
+   "en": "{minutes}m {seconds}s",
+   "tr": "{minutes} dk {seconds} sn"
+  },
+  "duration.hours": {
+   "en": "{hours}h {minutes}m {seconds}s",
+   "tr": "{hours} sa {minutes} dk {seconds} sn"
+  },
+  "duration.days": {
+   "en": "{days}d",
+   "tr": "{days} g"
+  },
+  "duration.daysHours": {
+   "en": "{days}d {hours}h",
+   "tr": "{days} g {hours} sa"
+  },
+  "duration.monthsDays": {
+   "en": "~{months}mo {days}d",
+   "tr": "~{months} ay {days} g"
+  },
+  "duration.exactDays": {
+   "en": "{days}d {hours}h {minutes}m {seconds}s",
+   "tr": "{days} g {hours} sa {minutes} dk {seconds} sn"
+  }
+ },
+ "workspace": {
+  "status.subagentsRunning.one": {
+   "en": "{n} subagent running",
+   "tr": "{n} alt ajan çalışıyor"
+  },
+  "status.subagentsRunning.other": {
+   "en": "{n} subagents running",
+   "tr": "{n} alt ajan çalışıyor"
+  }
+ },
+ "chat": {
+  "duration.milliseconds": {
+   "en": "{milliseconds}ms",
+   "tr": "{milliseconds} ms"
+  },
+  "duration.compactSeconds": {
+   "en": "{seconds}s",
+   "tr": "{seconds} sn"
+  },
+  "duration.compactMinutes": {
+   "en": "{minutes}m{seconds}s",
+   "tr": "{minutes} dk {seconds} sn"
+  },
+  "message.retry.status": {
+   "en": "{label} ({retry}/{maximum}) · {seconds}s",
+   "tr": "{label} ({retry}/{maximum}) · {seconds} sn"
+  },
+  "message.retry.countdown": {
+   "en": "{seconds}s",
+   "tr": "{seconds} sn"
+  },
+  "message.stepProcess.sharedPrefix": {
+   "en": "",
+   "tr": ""
+  }
+ },
+ "question": {
+  "wait.countdown": {
+   "en": "Continuing in {seconds}s",
+   "tr": "{seconds} sn içinde devam ediliyor"
+  },
+  "wait.paused": {
+   "en": "Paused · {seconds}s remaining",
+   "tr": "Duraklatıldı · {seconds} sn kaldı"
+  }
+ },
+ "schedule.catalog": {
+  "time.locale": {
+   "en": "en",
+   "tr": "tr-TR"
+  }
+ },
+ "schedule.manager": {
+  "time.locale": {
+   "en": "en",
+   "tr": "tr-TR"
+  }
+ },
+ "command": {
+  "token.goal": {
+   "en": "goal",
+   "tr": "goal"
+  },
+  "token.plan": {
+   "en": "plan",
+   "tr": "plan"
+  },
+  "token.feedback": {
+   "en": "feedback",
+   "tr": "feedback"
+  },
+  "token.compact": {
+   "en": "compact",
+   "tr": "compact"
+  },
+  "token.permission": {
+   "en": "permission",
+   "tr": "permission"
+  },
+  "token.export": {
+   "en": "export",
+   "tr": "export"
+  }
+ },
+ "trajectory": {
+  "view.trajectory": {
+   "en": "Trajectory",
+   "tr": "Trajectory"
+  },
+  "toolbar.aria": {
+   "en": "Trajectory toolbar",
+   "tr": "Trajectory araç çubuğu"
+  },
+  "toolbar.search": {
+   "en": "Search trajectory",
+   "tr": "Trajectory içinde ara"
+  },
+  "history.loadingTrajectory": {
+   "en": "Loading trajectory…",
+   "tr": "Trajectory yükleniyor…"
+  },
+  "timeline.aria": {
+   "en": "Trajectory timeline",
+   "tr": "Trajectory zaman çizelgesi"
+  }
+ },
+ "slotInspector": {
+  "details.shadowed": {
+   "en": "Shadowed",
+   "tr": "Örtüldü"
+  },
+  "details.occupants": {
+   "en": "Occupants",
+   "tr": "İçindekiler"
+  }
+ },
+ "pluginManager": {
+  "registryToggle": {
+   "en": "Registry",
+   "tr": "Registry"
+  },
+  "registryLegend": {
+   "en": "The npm registry the plugin is downloaded from",
+   "tr": "Eklentinin indirildiği npm registry"
+  },
+  "registryDefault": {
+   "en": "Default registry",
+   "tr": "Varsayılan registry"
+  },
+  "registryOfficial": {
+   "en": "Official npm registry",
+   "tr": "Resmî npm registry"
+  },
+  "registryCustomHint": {
+   "en": "Enter an internal or private npm registry address starting with http:// or https://. If it requires a login, store the credentials in ~/.npmrc on this machine.",
+   "tr": "http:// veya https:// ile başlayan dahili ya da özel bir npm registry adresi girin. Giriş gerekiyorsa kimlik bilgilerini bu makinedeki ~/.npmrc dosyasında saklayın."
+  },
+  "installProblemNetwork": {
+   "en": "The plugin registry could not be reached; check the network and try again",
+   "tr": "Eklenti registry'sine ulaşılamadı; ağı denetleyip yeniden deneyin"
+  },
+  "installProblemNetworkAll": {
+   "en": "No registry could be reached (tried: {registries}); check the network or proxy settings, or change the registry",
+   "tr": "Hiçbir registry'ye ulaşılamadı (denenen: {registries}); ağı veya proxy ayarlarını denetleyin ya da registry'yi değiştirin"
+  },
+  "versionsFailedNetwork": {
+   "en": "Could not reach the registry",
+   "tr": "Registry'ye ulaşılamadı"
+  },
+  "versionsRegistry": {
+   "en": "Registry",
+   "tr": "Registry"
+  },
+  "versionsFallbackHint": {
+   "en": "{registry} could not be reached; the list comes from a fallback registry",
+   "tr": "{registry} adresine ulaşılamadı; liste yedek bir registry'den geliyor"
+  },
+  "installChangeRegistry": {
+   "en": "Change registry",
+   "tr": "Registry'yi değiştir"
+  },
+  "installAttempt": {
+   "en": "{previous} could not serve the package; retrying through {registry} (registry {index} of {total})",
+   "tr": "{previous} paketi sunamadı; {registry} üzerinden yeniden deneniyor (registry {index}/{total})"
+  },
+  "installFailureNetworkAll": {
+   "en": "No registry could be reached (tried: {registries}). Check the network or proxy settings, or change the registry and retry.",
+   "tr": "Hiçbir registry'ye ulaşılamadı (denenen: {registries}). Ağı veya proxy ayarlarını denetleyin ya da registry'yi değiştirip yeniden deneyin."
+  },
+  "installFailureNetworkHost": {
+   "en": "{host} could not be reached. A GitHub address or a .tgz link is not fetched through the registry: this machine must reach it directly or through a proxy. If the plugin is also published to npm, enter its package name instead.",
+   "tr": "{host} adresine ulaşılamadı. GitHub adresi veya .tgz bağlantısı registry üzerinden alınmaz: bu makinenin ona doğrudan ya da bir proxy üzerinden ulaşması gerekir. Eklenti npm'de de yayımlandıysa bunun yerine paket adını girin."
+  }
+ }
+}

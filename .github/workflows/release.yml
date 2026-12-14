@@ -1,0 +1,37 @@
+name: release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '26.13.1'
+      - name: Gates
+        run: |
+          node tools/build.mjs
+          git diff --exit-code -- client.js
+          node tools/audit.mjs
+          node tools/verify-bundle.mjs
+          node --test
+          node --check client.js
+      - name: Build the installable archive
+        run: |
+          npm pack
+          sha256sum dsh-turkish-*.tgz > SHA256SUMS.txt
+          cat SHA256SUMS.txt
+      - name: Publish the release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            dsh-turkish-*.tgz
+            SHA256SUMS.txt
+          body_path: CHANGELOG.md

@@ -1,0 +1,45 @@
+{
+  "name": "dsh-turkish",
+  "version": "0.1.0",
+  "description": "Türkçe dil paketi for the DeepSeek Harness (DSH) web interface — 88 namespaces, 5.384 çevrilmiş dize",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "dsh": "^0.3.0-rc.2",
+    "node": "^24.22.3 || >=26.13.1"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  },
+  "icon": "./icon.svg",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "audit": "node tools/audit.mjs",
+    "verify": "node tools/verify-bundle.mjs",
+    "test": "node --test"
+  }
+}
