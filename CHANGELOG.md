@@ -3,7 +3,7 @@
 ## 0.1.0 — 2026-12-14
 
 - İlk sürüm: DSH **0.3.0-rc.2** için Türkçe dil paketi.
-- **91 namespace / 5.435 dize** çevrildi (5.257 çeviri + 178 bilinçli İngilizce) (DSH'nin yüklü paketlerindeki tüm `ctx.locale.register`
+- **91 namespace / 5.435 dize** çevrildi (5.259 çeviri + 176 bilinçli İngilizce) (DSH'nin yüklü paketlerindeki tüm `ctx.locale.register`
   sözlükleri; adı `dsh-client-*` olmayan paketler ve `.tsx` istemci dosyaları dahil).
 - `tr` dili `fallback: en` ile kaydedilir; eksik anahtarlar İngilizceye düşer.
 - Çeviri belleği (`en` + `tr`) sayesinde DSH güncellemelerinde bayat çeviri kullanılmaz.
