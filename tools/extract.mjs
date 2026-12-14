@@ -23,7 +23,7 @@ function walk(dir, out = []) {
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
     const full = path.join(dir, entry.name)
     if (entry.isDirectory()) walk(full, out)
-    else if (entry.name.endsWith('.ts') && !entry.name.endsWith('.d.ts')) out.push(full)
+    else if ((entry.name.endsWith('.ts') || entry.name.endsWith('.tsx')) && !entry.name.endsWith('.d.ts')) out.push(full)
   }
   return out
 }
@@ -155,6 +155,11 @@ for (const [name, list] of [['added', added], ['changed', changed], ['removed', 
   for (const id of list.slice(0, 40)) console.log('  ' + id)
 }
 if (problems.length) for (const problem of problems.slice(0, 10)) console.log('problem: ' + problem)
+
+if (problems.length) {
+  console.error(`\n${problems.length} çıkarma sorunu var; envanter güvenilir değil, düzeltmeden --apply kullanma.`)
+  process.exit(2)
+}
 
 if (apply) {
   fs.writeFileSync(committedPath, JSON.stringify(inventory, null, 1))

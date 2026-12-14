@@ -15,12 +15,22 @@ const run = (script, extra = []) => {
 
 const args = process.argv.slice(2)
 const rootIndex = args.indexOf('--dsh-root')
-const dshArgs = rootIndex !== -1 ? ['--dsh-root', args[rootIndex + 1]] : []
+const dshArgs = [
+  ...(rootIndex !== -1 ? ['--dsh-root', args[rootIndex + 1]] : []),
+  ...(args.includes('--apply') ? ['--apply'] : []),
+]
 
 console.log('1/3 extracting the English inventory…')
 const extractStatus = run('extract.mjs', dshArgs)
-if (extractStatus === 2) process.exit(2)
-if (extractStatus === 1) console.log('\nYeni/değişen anahtarlar yukarıda. Çevirdikten sonra bu komutu tekrar çalıştır.')
+if (extractStatus === 2) {
+  console.error('\nÇıkarma başarısız: --dsh-root yolunu kontrol et veya yukarıdaki sorunları gider.')
+  process.exit(2)
+}
+if (extractStatus === 1) {
+  console.error('\nEnvanter ile sözlük arasında fark var: yeni/değişen anahtarları çevir, sonra tekrar çalıştır.')
+  console.error('Envanteri onaylamak için: node tools/extract.mjs --dsh-root <yol> --apply')
+  process.exit(1)
+}
 
 console.log('\n2/3 rebuilding the bundle…')
 if (run('build.mjs') !== 0) process.exit(1)

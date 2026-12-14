@@ -11,7 +11,8 @@ const placeholderSet = (s) => [...String(s).matchAll(/\{[^}]*\}/g)].map((m) => m
 const { inventory, memory, overrides } = loadInputs()
 const { resolved, missing, stale } = resolveAll({ inventory, memory, overrides })
 
-const issues = { missing, stale: [], placeholders: [], cjk: [], invisible: [], empty: [], nfc: [] }
+const reviewedEnglish = new Set(fs.existsSync(path.join(ROOT, 'data/english-by-design.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data/english-by-design.json'), 'utf8')) : [])
+const issues = { missing, stale: [], placeholders: [], cjk: [], invisible: [], empty: [], nfc: [], unreviewedEnglish: [] }
 const brandKept = []
 
 for (const ns of Object.keys(inventory)) {
@@ -25,19 +26,24 @@ for (const ns of Object.keys(inventory)) {
     if (INVISIBLE.test(value)) issues.invisible.push(id)
     if (!value.trim() && source.trim()) issues.empty.push(id)
     if (value.normalize('NFC') !== value) issues.nfc.push(id)
-    if (value === source && source.length > 3) brandKept.push(`${id} = ${JSON.stringify(source)}`)
+    if (value === source && source.length > 3) {
+      brandKept.push(`${id} = ${JSON.stringify(source)}`)
+      if (!reviewedEnglish.has(`${ns}/${key}`)) issues.unreviewedEnglish.push(`${id} = ${JSON.stringify(source)}`)
+    }
   }
 }
 for (const id of stale) issues.stale.push(id)
 
 const total = Object.values(inventory).reduce((a, o) => a + Object.keys(o).length, 0)
 const covered = Object.values(resolved).reduce((a, o) => a + Object.keys(o).length, 0)
-const failures = ['placeholders', 'cjk', 'invisible', 'empty', 'nfc', 'stale'].reduce((a, k) => a + issues[k].length, 0) + issues.missing.length
+const failures = ['placeholders', 'cjk', 'invisible', 'empty', 'nfc', 'stale', 'unreviewedEnglish'].reduce((a, k) => a + issues[k].length, 0) + issues.missing.length
 
 console.log(JSON.stringify({
   namespaces: Object.keys(inventory).length,
   keys: total,
-  translated: covered,
+  resolved: covered,
+  translated: covered - brandKept.length,
+  englishByDesign: brandKept.length,
   coverage: `${Math.round((covered / total) * 100)}%`,
   keptEnglish: brandKept.length,
   memoryRecords: Object.values(memory).reduce((a, o) => a + Object.keys(o).length, 0),
@@ -49,5 +55,4 @@ for (const [name, list] of Object.entries(issues)) {
   console.error(`\n${name} (${list.length}):`)
   for (const item of list.slice(0, 15)) console.error('  ' + item)
 }
-fs.writeFileSync(path.join(ROOT, 'data/kept-english.json'), JSON.stringify(brandKept, null, 1))
 process.exit(failures ? 1 : 0)

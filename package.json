@@ -1,7 +1,7 @@
 {
   "name": "dsh-turkish",
   "version": "0.1.0",
-  "description": "Türkçe dil paketi for the DeepSeek Harness (DSH) web interface — 88 namespaces, 5.384 çevrilmiş dize",
+  "description": "DeepSeek Harness (DSH) web arayüzü için Türkçe dil paketi — 91 namespace, 5.435 dize. Turkish language pack for DSH.",
   "license": "MIT",
   "type": "module",
   "engines": {
@@ -12,7 +12,8 @@
     ".": "./index.js",
     "./client": "./client.js",
     "./locale/*.json": "./locale/*.json",
-    "./icon": "./icon.svg"
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
   },
   "files": [
     "index.js",
@@ -41,5 +42,27 @@
     "audit": "node tools/audit.mjs",
     "verify": "node tools/verify-bundle.mjs",
     "test": "node --test"
-  }
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "deepseek",
+    "turkish",
+    "turkce",
+    "localization",
+    "i18n",
+    "language-pack",
+    "locale",
+    "tr",
+    "plugin",
+    "ui-translation"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hcsolakoglu/dsh-turkish.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hcsolakoglu/dsh-turkish/issues"
+  },
+  "homepage": "https://github.com/hcsolakoglu/dsh-turkish#readme"
 }

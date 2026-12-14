@@ -23,6 +23,12 @@ jobs:
           node tools/verify-bundle.mjs
           node --test
           node --check client.js
+      - name: Tag matches the package version
+        run: |
+          node -e "const v=require('./package.json').version; if (process.env.GITHUB_REF_NAME !== 'v'+v) { console.error('tag '+process.env.GITHUB_REF_NAME+' != v'+v); process.exit(1) }"
+      - name: Extract the release notes for this version
+        run: |
+          node -e "const fs=require('fs');const s=fs.readFileSync('CHANGELOG.md','utf8');const m=s.match(/## [^\n]+\n[\s\S]*?(?=\n## |$)/);if(!m)process.exit(1);fs.writeFileSync('RELEASE_NOTES.md',m[0].trim()+'\n')"
       - name: Build the installable archive
         run: |
           npm pack
@@ -34,4 +40,4 @@ jobs:
           files: |
             dsh-turkish-*.tgz
             SHA256SUMS.txt
-          body_path: CHANGELOG.md
+          body_path: RELEASE_NOTES.md

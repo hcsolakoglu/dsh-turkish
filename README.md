@@ -1,5 +1,19 @@
 # dsh-turkish — DeepSeek Harness Türkçe arayüz
 
+[English](README.en.md)
+
+[![CI](https://github.com/hcsolakoglu/dsh-turkish/actions/workflows/ci.yml/badge.svg)](https://github.com/hcsolakoglu/dsh-turkish/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/hcsolakoglu/dsh-turkish?display_name=tag)](https://github.com/hcsolakoglu/dsh-turkish/releases)
+[![Coverage](https://img.shields.io/badge/kapsam-100%25-brightgreen)]()
+[![DSH](https://img.shields.io/badge/DSH-0.3.0--rc.2-blue)]()
+[![License](https://img.shields.io/github/license/hcsolakoglu/dsh-turkish)](LICENSE)
+
+
+**DeepSeek Harness (DSH) Türkçe dil paketi.** DSH'nin web arayüzünü Türkçeye çeviren, tek komutla
+kurulan bir istemci eklentisi. Türkçe arayüz arayan DSH kullanıcıları için **91 namespace ve
+5.435 dize** ile tam kapsam sunar; kurulum `dsh plugin --profile web add` ile yapılır, npm paketi
+yoktur, çalışma zamanı bağımlılığı yoktur.
+
 DeepSeek Harness (`dsh`) web arayüzünün **Türkçe** dil paketi. DSH'nin kendi yerelleştirme
 servisini (`ctx.locale.addLanguage` + `ctx.locale.register`) kullanır: çekirdek dosyalara
 dokunmaz, bir istemci eklentisi olarak kurulur ve **Ayarlar → Genel → Dil** listesine
@@ -7,7 +21,7 @@ dokunmaz, bir istemci eklentisi olarak kurulur ve **Ayarlar → Genel → Dil** 
 
 | | |
 |---|---|
-| Kapsam | **88 namespace · 5.384 dize** (DSH 0.3.0-rc.2) |
+| Kapsam | **91 namespace · 5.435 dize** — 5.257 çeviri + 178 bilinçli İngilizce (DSH 0.3.0-rc.2) |
 | Dil kimliği | `tr` (fallback: `en`) |
 | Çalışma zamanı bağımlılığı | yok, kurulum betiği yok |
 | Lisans | MIT |
@@ -29,7 +43,8 @@ Doğrudan GitHub'dan (pinli etiket önerilir; `main` dalı değişebilir):
 dsh plugin --profile web add "github:hcsolakoglu/dsh-turkish#v0.1.0"
 ```
 
-Sürüm arşiviyle (proxy/git sorunlarında): Releases sayfasındaki `dsh-turkish-0.1.0.tgz`
+Sürüm arşiviyle (proxy/git sorunlarında; `github:` kurulumu git ve GitHub erişimi gerektirir,
+kurumsal proxy arkasında `HTTPS_PROXY` ayarlayın): Releases sayfasındaki `dsh-turkish-0.1.0.tgz`
 dosyasını indirip
 
 ```sh
@@ -49,8 +64,9 @@ dsh plugin --profile web remove dsh-turkish
 dsh plugin --profile web add "github:hcsolakoglu/dsh-turkish#vX.Y.Z"
 ```
 
-DSH yükselttikten sonra paket henüz o sürüme güncellenmemişse: eklenti kapanmaz, yeni eklenen
-metinler İngilizce görünür (anahtar bazında `en` fallback). Sürüm matrisi `CHANGELOG.md` içinde.
+DSH 0.3.x yamalarında eklenti çalışmaya devam eder; yeni eklenen metinler İngilizce görünür
+(anahtar bazında `en` fallback). 0.4.0 ve sonrasında `engines.dsh` gereği eklenti **devre dışı
+kalır**; o sürüm için güncellenmiş paket yayınlanana kadar 0.3.x kullanın.
 
 ## Kaldırma
 
@@ -64,8 +80,8 @@ Ardından DSH'yi yeniden başlat ve tarayıcıyı yenile. Dil seçimi tarayıcı
 ## Bilinen sınırlar
 
 - **Açılış ekranı** (`Loading plugins…`, `Failed to load plugins`) DSH'nin kendi shell
-  bundle'ında sabittir ve dil API'sinden geçmez. `tools/shell-strings.mjs` bunları opt-in
-  olarak yamalar (`--check` / `--apply` / `--revert`); DSH yükseltmesi yamayı sıfırlar.
+  bundle'ında sabittir ve dil API'sinden geçmez. `tools/shell-strings.mjs` bunları opt-in yamalar; klonlanmış depoda:
+  `node tools/shell-strings.mjs --dsh-root <kurulu dsh> --check|--apply|--revert`. DSH yükseltmesi yamayı sıfırlar.
 - **Üçüncü parti eklentiler** kendi arayüz metinlerini paketlerinde sabit tutuyorsa (dil API'sine
   kaydolmuyorlarsa) bu paket onları çeviremez.
 - **Host tarafından gelen metinler** (araç açıklamaları, çalışma zamanı hata iletileri) ve

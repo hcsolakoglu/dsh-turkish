@@ -20,8 +20,10 @@ if (!Array.isArray(pkg.files) || !pkg.files.includes('client.js')) problems.push
 if (pkg.scripts?.prepare || pkg.scripts?.postinstall) problems.push('no lifecycle scripts allowed')
 
 const patch = read('cordis.patch.yml')
-if (!patch.includes(PACKAGE_NAME)) problems.push('cordis.patch.yml does not name the package')
-if (!/insert:/.test(patch)) problems.push('cordis.patch.yml has no insert row')
+const patchShape = /^- insert:\s*\n\s*- id: ['"]?([\w-]+)['"]?\s*\n\s*name: ['"]?([\w@/.-]+)['"]?\s*$/m
+const patchMatch = patchShape.exec(patch.trim() + '\n')
+if (!patchMatch) problems.push('cordis.patch.yml must be exactly one insert row with id and name')
+else if (patchMatch[1] !== PACKAGE_NAME || patchMatch[2] !== PACKAGE_NAME) problems.push(`cordis.patch.yml must insert ${PACKAGE_NAME} with a matching name`)
 
 const client = read('client.js')
 const { resolved } = resolveAll(loadInputs())

@@ -1,5 +1,6 @@
 // Shared TS-object-literal reader for the DSH locale dictionaries.
 import fs from 'node:fs'
+import path from 'node:path'
 
 const read = (f) => fs.readFileSync(f, 'utf8')
 
@@ -158,16 +159,12 @@ export function findDeclObject(text, name) {
 
 export function resolveModule(fromFile, spec, files) {
   if (!spec.startsWith('.')) return null
-  const dir = fromFile.slice(0, fromFile.lastIndexOf('/'))
-  const parts = (dir + '/' + spec).split('/')
-  const out = []
-  for (const p of parts) {
-    if (p === '.' || p === '') continue
-    if (p === '..') out.pop()
-    else out.push(p)
+  const base = path.resolve(path.dirname(fromFile), spec)
+  const candidates = [base, base + '.ts', base + '.tsx', path.join(base, 'index.ts'), path.join(base, 'index.tsx')]
+  for (const candidate of candidates) {
+    const hit = files.find((file) => path.normalize(file) === path.normalize(candidate))
+    if (hit) return hit
   }
-  const base = '/' + out.join('/')
-  for (const c of [base, base + '.ts', base + '.tsx', `${base}/index.ts`, `${base}/index.tsx`]) if (files.includes(c)) return c
   return null
 }
 

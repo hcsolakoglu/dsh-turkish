@@ -1,0 +1,48 @@
+name: Hata bildirimi
+description: Arayüzde yanlış, eksik veya bozuk görünen bir metni bildir
+title: "[hata] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Teşekkürler. Sorunu **tek bir metin** üzerinden tarif etmek en hızlısı.
+  - type: input
+    id: screen
+    attributes:
+      label: Hangi ekran?
+      description: Ayarlar → Genel, oturum başlığı, onay diyaloğu gibi.
+      placeholder: "Ayarlar → Genel → Dil"
+    validations:
+      required: true
+  - type: textarea
+    id: seen
+    attributes:
+      label: Görünen metin
+      description: Türkçe metni olduğu gibi yaz (veya İngilizce kalmışsa İngilizcesini).
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Olması gereken
+      description: Önerdiğin Türkçe metin.
+      render: text
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: Sürümler
+      description: DSH sürümü ve dsh-turkish sürümü.
+      placeholder: "DSH 0.3.0-rc.2 · dsh-turkish 0.1.0"
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Ek bilgi
+      description: Ekran görüntüsü, tema, tarayıcı.
+    validations:
+      required: false

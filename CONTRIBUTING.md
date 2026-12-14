@@ -66,5 +66,7 @@ node tools/extract.mjs --apply                 # raporu onaylarsanız envanteri 
 node tools/build.mjs && node tools/audit.mjs
 ```
 
-`audit` yeni eklenen anahtarları "missing" olarak listeler; çevirdikçe kapsam artar. Sürüm
+Bilinçli olarak İngilizce kalan dizeler `data/english-by-design.json` içinde listelenir; `audit`,
+listede olmayan yeni bir İngilizce metni hata olarak bildirir. `audit` yeni eklenen anahtarları
+"missing" olarak listeler; çevirdikçe kapsam artar. Sürüm
 yükseltmesinde `package.json` içindeki `engines.dsh` alt sınırı da güncellenir.

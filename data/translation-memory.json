@@ -1238,15 +1238,15 @@
   },
   "duration.compactSeconds": {
    "en": "{seconds}s",
-   "tr": "{seconds}sn"
+   "tr": "{seconds} sn"
   },
   "duration.compactMinutes": {
    "en": "{minutes}m{seconds}s",
-   "tr": "{minutes}dk {seconds}sn"
+   "tr": "{minutes} dk {seconds} sn"
   },
   "duration.milliseconds": {
    "en": "{milliseconds}ms",
-   "tr": "{milliseconds}ms"
+   "tr": "{milliseconds} ms"
   },
   "stats.counts": {
    "en": "{turns} turns {steps} steps",
@@ -1254,7 +1254,7 @@
   },
   "stats.cacheHit": {
    "en": "Cache hit {percent}%",
-   "tr": "Önbellek isabeti {percent}%"
+   "tr": "Önbellek isabeti %{percent}"
   },
   "stats.dialog.title": {
    "en": "Session statistics",
@@ -1678,7 +1678,7 @@
   },
   "message.retry.status": {
    "en": "{label} ({retry}/{maximum}) · {seconds}s",
-   "tr": "{label} ({retry}/{maximum}) · {seconds}sn"
+   "tr": "{label} ({retry}/{maximum}) · {seconds} sn"
   },
   "message.retry.title": {
    "en": "{label} ({retry}/{maximum})",
@@ -1686,7 +1686,7 @@
   },
   "message.retry.countdown": {
    "en": "{seconds}s",
-   "tr": "{seconds}sn"
+   "tr": "{seconds} sn"
   },
   "message.retry.delay": {
    "en": "Retry delay: ",
@@ -1822,7 +1822,7 @@
   },
   "clock.md": {
    "en": "{m}/{d}",
-   "tr": "{m}/{d}"
+   "tr": "{d}/{m}"
   },
   "clock.ymd": {
    "en": "{y}-{m}-{d}",
@@ -3392,7 +3392,7 @@
   },
   "detail.field.props": {
    "en": "Props",
-   "tr": "Props"
+   "tr": "Özellikler"
   },
   "detail.field.data": {
    "en": "Data",
@@ -3824,7 +3824,7 @@
   },
   "tool.title.inspect": {
    "en": "Query Cordis environment",
-   "tr": "İncele"
+   "tr": "Cordis ortamını sorgula"
   },
   "tool.title.runCordis": {
    "en": "Run Cordis Plugin",
@@ -5116,11 +5116,11 @@
   },
   "skill": {
    "en": "Skills",
-   "tr": "Yetenekler"
+   "tr": "Beceriler"
   },
   "subagent": {
    "en": "Subagents",
-   "tr": "Alt aracılar"
+   "tr": "Alt ajanlar"
   },
   "loading": {
    "en": "Loading…",
@@ -5372,7 +5372,7 @@
   },
   "menu.aria": {
    "en": "Model and reasoning effort",
-   "tr": "Model ve çaba düzeyi"
+   "tr": "Model ve akıl yürütme çabası"
   },
   "menu.model": {
    "en": "Model",
@@ -5880,7 +5880,7 @@
  "settings.permission": {
   "title": {
    "en": "Default session permission",
-   "tr": "İzinler"
+   "tr": "Varsayılan oturum izni"
   },
   "description": {
    "en": "Choose the default permission mode for new sessions",
@@ -6332,19 +6332,19 @@
   },
   "registryToggle": {
    "en": "Registry",
-   "tr": "Kayıt defteri"
+   "tr": "Registry"
   },
   "registryLegend": {
    "en": "The npm registry the plugin is downloaded from",
-   "tr": "Eklentinin indirildiği npm kayıt defteri"
+   "tr": "Eklentinin indirildiği npm registry"
   },
   "registryDefault": {
    "en": "Default registry",
-   "tr": "Varsayılan kayıt defteri"
+   "tr": "Varsayılan registry"
   },
   "registryOfficial": {
    "en": "Official npm registry",
-   "tr": "Resmî npm kayıt defteri"
+   "tr": "Resmî npm registry"
   },
   "registryNpmmirror": {
    "en": "Mainland China mirror",
@@ -6360,7 +6360,7 @@
   },
   "registryCustomHint": {
    "en": "Enter an internal or private npm registry address starting with http:// or https://. If it requires a login, store the credentials in ~/.npmrc on this machine.",
-   "tr": "http:// veya https:// ile başlayan dahili ya da özel bir npm kayıt defteri adresi girin. Giriş gerekiyorsa kimlik bilgilerini bu makinedeki ~/.npmrc dosyasında saklayın."
+   "tr": "http:// veya https:// ile başlayan dahili ya da özel bir npm registry adresi girin. Giriş gerekiyorsa kimlik bilgilerini bu makinedeki ~/.npmrc dosyasında saklayın."
   },
   "registryCustomInvalid": {
    "en": "Enter an address starting with http:// or https://",
@@ -6424,11 +6424,11 @@
   },
   "installProblemNetwork": {
    "en": "The plugin registry could not be reached; check the network and try again",
-   "tr": "Eklenti kayıt defterine ulaşılamadı; ağı denetleyip yeniden deneyin"
+   "tr": "Eklenti registry'sine ulaşılamadı; ağı denetleyip yeniden deneyin"
   },
   "installProblemNetworkAll": {
    "en": "No registry could be reached (tried: {registries}); check the network or proxy settings, or change the registry",
-   "tr": "Hiçbir kayıt defterine ulaşılamadı (denenen: {registries}); ağı veya proxy ayarlarını denetleyin ya da kayıt defterini değiştirin"
+   "tr": "Hiçbir registry'ye ulaşılamadı (denenen: {registries}); ağı veya proxy ayarlarını denetleyin ya da registry'yi değiştirin"
   },
   "installProblemUnknown": {
    "en": "The plugin could not be looked up: {reason}",
@@ -6520,7 +6520,7 @@
   },
   "versionsFailedNetwork": {
    "en": "Could not reach the registry",
-   "tr": "Kayıt defterine ulaşılamadı"
+   "tr": "Registry'ye ulaşılamadı"
   },
   "versionsFailedOther": {
    "en": "Could not check for updates",
@@ -6564,7 +6564,7 @@
   },
   "versionsRegistry": {
    "en": "Registry",
-   "tr": "Kayıt defteri"
+   "tr": "Registry"
   },
   "versionsCheckedAtLabel": {
    "en": "Checked at",
@@ -6576,7 +6576,7 @@
   },
   "versionsFallbackHint": {
    "en": "{registry} could not be reached; the list comes from a fallback registry",
-   "tr": "{registry} kayıt defterine ulaşılamadı; liste yedek bir kayıt defterinden geliyor"
+   "tr": "{registry} adresine ulaşılamadı; liste yedek bir registry'den geliyor"
   },
   "versionsPrimaryTag": {
    "en": "First",
@@ -6868,7 +6868,7 @@
   },
   "installSubjectTarball": {
    "en": "Tarball",
-   "tr": "Tarball"
+   "tr": "Arşiv (.tgz)"
   },
   "installLocation": {
    "en": "Installs into {dir}",
@@ -6884,11 +6884,11 @@
   },
   "installChangeRegistry": {
    "en": "Change registry",
-   "tr": "Kayıt defterini değiştir"
+   "tr": "Registry'yi değiştir"
   },
   "installAttempt": {
    "en": "{previous} could not serve the package; retrying through {registry} (registry {index} of {total})",
-   "tr": "{previous} paketi sunamadı; {registry} üzerinden yeniden deneniyor (kayıt defteri {index}/{total})"
+   "tr": "{previous} paketi sunamadı; {registry} üzerinden yeniden deneniyor (registry {index}/{total})"
   },
   "installAttemptBadge": {
    "en": "Attempt {index} · {registry}",
@@ -6900,11 +6900,11 @@
   },
   "installFailureNetworkAll": {
    "en": "No registry could be reached (tried: {registries}). Check the network or proxy settings, or change the registry and retry.",
-   "tr": "Hiçbir kayıt defterine ulaşılamadı (denenen: {registries}). Ağı veya proxy ayarlarını denetleyin ya da kayıt defterini değiştirip yeniden deneyin."
+   "tr": "Hiçbir registry'ye ulaşılamadı (denenen: {registries}). Ağı veya proxy ayarlarını denetleyin ya da registry'yi değiştirip yeniden deneyin."
   },
   "installFailureNetworkHost": {
    "en": "{host} could not be reached. A GitHub address or a .tgz link is not fetched through the registry: this machine must reach it directly or through a proxy. If the plugin is also published to npm, enter its package name instead.",
-   "tr": "{host} adresine ulaşılamadı. GitHub adresi veya .tgz bağlantısı kayıt defteri üzerinden alınmaz: bu makinenin ona doğrudan ya da bir proxy üzerinden ulaşması gerekir. Eklenti npm'de de yayımlandıysa bunun yerine paket adını girin."
+   "tr": "{host} adresine ulaşılamadı. GitHub adresi veya .tgz bağlantısı registry üzerinden alınmaz: bu makinenin ona doğrudan ya da bir proxy üzerinden ulaşması gerekir. Eklenti npm'de de yayımlandıysa bunun yerine paket adını girin."
   },
   "installFailureNotFound": {
    "en": "No such plugin was found",
@@ -7896,15 +7896,15 @@
   },
   "time.minutes": {
    "en": "{n}min",
-   "tr": "{n}dk"
+   "tr": "{n} dk"
   },
   "time.hours": {
    "en": "{n}h",
-   "tr": "{n}sa"
+   "tr": "{n} sa"
   },
   "time.days": {
    "en": "{n}d",
-   "tr": "{n}g"
+   "tr": "{n} g"
   },
   "time.months": {
    "en": "{n}mo",
@@ -7950,15 +7950,15 @@
   },
   "trigger.one": {
    "en": "{count} automation task",
-   "tr": "{count} hatırlatma"
+   "tr": "{count} otomasyon görevi"
   },
   "trigger.other": {
    "en": "{count} automation tasks",
-   "tr": "{count} hatırlatma"
+   "tr": "{count} otomasyon görevi"
   },
   "list.aria": {
    "en": "Enabled automation tasks",
-   "tr": "Etkin hatırlatmalar"
+   "tr": "Etkin otomasyon görevleri"
   },
   "list.nextRun": {
    "en": "Next run",
@@ -7998,7 +7998,7 @@
   },
   "time.locale": {
    "en": "en",
-   "tr": "tr"
+   "tr": "tr-TR"
   },
   "time.utcPrefix": {
    "en": "UTC",
@@ -9814,15 +9814,15 @@
   },
   "desktop.channel.stable": {
    "en": "Stable",
-   "tr": "Stable"
+   "tr": "Kararlı"
   },
   "desktop.channel.develop": {
    "en": "Development",
-   "tr": "Development"
+   "tr": "Geliştirme"
   },
   "desktop.channel.nightly": {
    "en": "Nightly",
-   "tr": "Nightly"
+   "tr": "Gecelik"
   },
   "desktop.channel.unlock.title": {
    "en": "Switch to nightly updates?",
@@ -9922,7 +9922,7 @@
   },
   "desktop.update.progress": {
    "en": "{percent}%",
-   "tr": "{percent}%"
+   "tr": "%{percent}"
   },
   "desktop.update.verifying": {
    "en": "Verifying update files…",
@@ -9946,7 +9946,7 @@
   },
   "desktop.update.downloadDetail": {
    "en": "Downloading update: {percent}%\nTarget version: {version}",
-   "tr": "Güncelleme indiriliyor: {percent}%\nHedef sürüm: {version}"
+   "tr": "Güncelleme indiriliyor: %{percent}\nHedef sürüm: {version}"
   },
   "desktop.update.checkFailed": {
    "en": "Could not check for updates. Please try again later.",
@@ -10324,11 +10324,11 @@
   },
   "baseUrl": {
    "en": "Base URL",
-   "tr": "Base URL"
+   "tr": "Temel URL"
   },
   "baseUrlDefault": {
    "en": "No default endpoint",
-   "tr": "Sağlayıcı varsayılanı"
+   "tr": "Varsayılan uç nokta yok"
   },
   "baseUrlEnvironment": {
    "en": "Provider endpoint configuration: {env}",
@@ -10436,7 +10436,7 @@
   },
   "retryBackoff": {
    "en": "Backoff",
-   "tr": "Backoff"
+   "tr": "Geri çekilme"
   },
   "retryValueNumber": {
    "en": "Enter a number.",
@@ -10520,7 +10520,7 @@
   },
   "modelAdvanced": {
    "en": "Model options",
-   "tr": "Kapasiteler"
+   "tr": "Model seçenekleri"
   },
   "modelInputTypes": {
    "en": "Input types",
@@ -10644,7 +10644,7 @@
   },
   "fetchNeedsBaseUrl": {
    "en": "Enter the base URL first, then fetch.",
-   "tr": "Önce Base URL'yi girin, sonra getirin."
+   "tr": "Önce temel URL'yi girin, sonra getirin."
   },
   "fetchEmpty": {
    "en": "The provider listed no models. Add them by hand.",
@@ -10732,7 +10732,7 @@
   },
   "customNeedsBaseUrl": {
    "en": "A custom provider needs a base URL.",
-   "tr": "Özel bir sağlayıcı için Base URL gerekir."
+   "tr": "Özel bir sağlayıcı için temel URL gerekir."
   },
   "customBaseUrlInvalid": {
    "en": "Enter a valid HTTP or HTTPS URL.",
@@ -11610,7 +11610,7 @@
   },
   "language": {
    "en": "en",
-   "tr": "tr"
+   "tr": "en"
   },
   "loading": {
    "en": "Rendering document...",
@@ -11706,7 +11706,7 @@
   },
   "zoomValue": {
    "en": "{percent}%",
-   "tr": "{percent}%"
+   "tr": "%{percent}"
   },
   "title": {
    "en": "Image",
@@ -11930,7 +11930,7 @@
   },
   "zoomValue": {
    "en": "{percent}%",
-   "tr": "{percent}%"
+   "tr": "%{percent}"
   },
   "title": {
    "en": "PDF",
@@ -12584,11 +12584,11 @@
  "skill": {
   "row.title": {
    "en": "Skill",
-   "tr": "Yetenek"
+   "tr": "Beceri"
   },
   "row.running": {
    "en": "Loading skill",
-   "tr": "Yetenek yükleniyor"
+   "tr": "Beceri yükleniyor"
   },
   "row.preparing": {
    "en": "Preparing to load a skill",
@@ -12596,11 +12596,11 @@
   },
   "row.failed": {
    "en": "Skill load failed",
-   "tr": "Yetenek yüklemesi başarısız"
+   "tr": "Beceri yüklemesi başarısız"
   },
   "row.stopped": {
    "en": "Skill load stopped",
-   "tr": "Yetenek yüklemesi durduruldu"
+   "tr": "Beceri yüklemesi durduruldu"
   },
   "row.instructions": {
    "en": "Instructions",
@@ -12718,7 +12718,7 @@
   },
   "details.occupants": {
    "en": "Occupants",
-   "tr": "Yerleşenler"
+   "tr": "İçindekiler"
   },
   "details.noOccupants": {
    "en": "No registrations",
@@ -12734,7 +12734,7 @@
   },
   "details.shadowed": {
    "en": "Shadowed",
-   "tr": "Gölgelendi"
+   "tr": "Örtüldü"
   },
   "details.order": {
    "en": "order",
@@ -12796,23 +12796,23 @@
   },
   "duration.seconds": {
    "en": "{seconds}s",
-   "tr": "{seconds}sn"
+   "tr": "{seconds} sn"
   },
   "duration.minutes": {
    "en": "{minutes}m {seconds}s",
-   "tr": "{minutes}d {seconds}s"
+   "tr": "{minutes} dk {seconds} sn"
   },
   "duration.hours": {
    "en": "{hours}h {minutes}m {seconds}s",
-   "tr": "{hours}sa {minutes}d {seconds}s"
+   "tr": "{hours} sa {minutes} dk {seconds} sn"
   },
   "duration.days": {
    "en": "{days}d",
-   "tr": "{days}g"
+   "tr": "{days} g"
   },
   "duration.daysHours": {
    "en": "{days}d {hours}h",
-   "tr": "{days}g {hours}sa"
+   "tr": "{days} g {hours} sa"
   },
   "duration.months": {
    "en": "~{months}mo",
@@ -12820,7 +12820,7 @@
   },
   "duration.monthsDays": {
    "en": "~{months}mo {days}d",
-   "tr": "~{months}ay {days}g"
+   "tr": "~{months} ay {days} g"
   },
   "duration.years": {
    "en": "~{years}y",
@@ -12832,7 +12832,7 @@
   },
   "duration.exactDays": {
    "en": "{days}d {hours}h {minutes}m {seconds}s",
-   "tr": "{days}g {hours}sa {minutes}dk {seconds}sn"
+   "tr": "{days} g {hours} sa {minutes} dk {seconds} sn"
   },
   "tokens.thousand": {
    "en": "{value}K",
@@ -12856,7 +12856,7 @@
   },
   "loading.label": {
    "en": "Loading subagents…",
-   "tr": "Alt aracılar yükleniyor…"
+   "tr": "Alt ajanlar yükleniyor…"
   },
   "load.idle": {
    "en": "Subagents not loaded",
@@ -12864,7 +12864,7 @@
   },
   "load.error": {
    "en": "Unable to load subagents",
-   "tr": "Alt aracılar yüklenemiyor"
+   "tr": "Alt ajanlar yüklenemedi"
   },
   "retry": {
    "en": "Retry",
@@ -12904,19 +12904,19 @@
   },
   "branch.collapse": {
    "en": "Collapse {label} descendants",
-   "tr": "{label} alt aracılarını daralt"
+   "tr": "{label} alt ajanlarını daralt"
   },
   "branch.expand": {
    "en": "Expand {label} descendants",
-   "tr": "{label} alt aracılarını genişlet"
+   "tr": "{label} alt ajanlarını genişlet"
   },
   "switcher.aria": {
    "en": "Switch subagent: {title}",
-   "tr": "Alt aracı değiştir: {title}"
+   "tr": "Alt ajan değiştir: {title}"
   },
   "tree.aria": {
    "en": "Subagent sessions",
-   "tr": "Alt aracı oturumları"
+   "tr": "Alt ajan oturumları"
   },
   "open.sidebar": {
    "en": "Open in sidebar",
@@ -12932,7 +12932,7 @@
   },
   "readonly.oneShot.title": {
    "en": "One-shot subagent record",
-   "tr": "Tek seferlik alt aracı kaydı"
+   "tr": "Tek seferlik alt ajan kaydı"
   },
   "readonly.title": {
    "en": "This subagent is read-only for now",
@@ -13048,11 +13048,11 @@
  "trajectory": {
   "view.trajectory": {
    "en": "Trajectory",
-   "tr": "Yörünge"
+   "tr": "Trajectory"
   },
   "toolbar.aria": {
    "en": "Trajectory toolbar",
-   "tr": "Yörünge araç çubuğu"
+   "tr": "Trajectory araç çubuğu"
   },
   "toolbar.duration": {
    "en": "Duration",
@@ -13108,7 +13108,7 @@
   },
   "toolbar.search": {
    "en": "Search trajectory",
-   "tr": "Yörüngede ara"
+   "tr": "Trajectory içinde ara"
   },
   "toolbar.searchPlaceholder": {
    "en": "Search",
@@ -13300,7 +13300,7 @@
   },
   "usage.tokens": {
    "en": "Tokens",
-   "tr": "Jeton"
+   "tr": "Token"
   },
   "usage.reasoning": {
    "en": "Reasoning",
@@ -13604,7 +13604,7 @@
   },
   "history.loadingTrajectory": {
    "en": "Loading trajectory…",
-   "tr": "Yörünge yükleniyor…"
+   "tr": "Trajectory yükleniyor…"
   },
   "history.loadingEarlier": {
    "en": "Loading earlier history…",
@@ -13776,7 +13776,7 @@
   },
   "timeline.aria": {
    "en": "Trajectory timeline",
-   "tr": "Yörünge zaman çizelgesi"
+   "tr": "Trajectory zaman çizelgesi"
   },
   "timeline.overviewAria": {
    "en": "Timeline overview; drag horizontally to focus events",
@@ -13910,11 +13910,11 @@
   },
   "wait.countdown": {
    "en": "Continuing in {seconds}s",
-   "tr": "{seconds}sn içinde devam ediliyor"
+   "tr": "{seconds} sn içinde devam ediliyor"
   },
   "wait.paused": {
    "en": "Paused · {seconds}s remaining",
-   "tr": "Duraklatıldı · {seconds}sn kaldı"
+   "tr": "Duraklatıldı · {seconds} sn kaldı"
   },
   "wait.held": {
    "en": "Waiting until you answer",
@@ -14434,11 +14434,11 @@
   },
   "archive.confirm.schedules.one": {
    "en": "{n} scheduled reminder: {names}",
-   "tr": "{n} zamanlanmış hatırlatma: {names}"
+   "tr": "{n} zamanlanmış otomasyon görevi: {names}"
   },
   "archive.confirm.schedules.other": {
    "en": "{n} scheduled reminders: {names}",
-   "tr": "{n} zamanlanmış hatırlatma: {names}"
+   "tr": "{n} zamanlanmış otomasyon görevi: {names}"
   },
   "archive.confirm.other.one": {
    "en": "{n} other item of work ({kind})",
@@ -14538,11 +14538,11 @@
   },
   "status.subagentsRunning.one": {
    "en": "{n} subagent running",
-   "tr": "{n} alt aracı çalışıyor"
+   "tr": "{n} alt ajan çalışıyor"
   },
   "status.subagentsRunning.other": {
    "en": "{n} subagents running",
-   "tr": "{n} alt aracı çalışıyor"
+   "tr": "{n} alt ajan çalışıyor"
   },
   "status.idle": {
    "en": "Idle",
@@ -14566,7 +14566,7 @@
   },
   "status.compact.planReview": {
    "en": "Plan review",
-   "tr": "Plan incelemesi"
+   "tr": "Plan incelemede"
   },
   "status.compact.answer": {
    "en": "Answer",
@@ -14610,15 +14610,15 @@
   },
   "time.minutes": {
    "en": "{n}min",
-   "tr": "{n}dk"
+   "tr": "{n} dk"
   },
   "time.hours": {
    "en": "{n}h",
-   "tr": "{n}sa"
+   "tr": "{n} sa"
   },
   "time.days": {
    "en": "{n}d",
-   "tr": "{n}g"
+   "tr": "{n} g"
   },
   "time.months": {
    "en": "{n}mo",
@@ -17060,15 +17060,15 @@
   },
   "duration.seconds": {
    "en": "{seconds}s",
-   "tr": "{seconds}sn"
+   "tr": "{seconds} sn"
   },
   "duration.minutes": {
    "en": "{minutes}m {seconds}s",
-   "tr": "{minutes}dk {seconds}sn"
+   "tr": "{minutes} dk {seconds} sn"
   },
   "duration.hours": {
    "en": "{hours}h {minutes}m",
-   "tr": "{hours}sa {minutes}dk"
+   "tr": "{hours} sa {minutes} dk"
   },
   "worktree.label": {
    "en": "New worktree",
@@ -18228,15 +18228,15 @@
   },
   "time.short.minutes": {
    "en": "{n}min",
-   "tr": "{n}dk"
+   "tr": "{n} dk"
   },
   "time.short.hours": {
    "en": "{n}h",
-   "tr": "{n}sa"
+   "tr": "{n} sa"
   },
   "time.short.days": {
    "en": "{n}d",
-   "tr": "{n}g"
+   "tr": "{n} g"
   },
   "time.short.months": {
    "en": "{n}mo",
@@ -20394,7 +20394,7 @@
   },
   "viewer.relayVersion": {
    "en": "relay {release}",
-   "tr": "relay {release}"
+   "tr": "Relay {release}"
   },
   "viewer.refused": {
    "en": "liveshare: {subject} was refused with {status}",
@@ -21008,19 +21008,19 @@
   },
   "completedWork": {
    "en": "Completed work: {count} ({percent}%)",
-   "tr": "Tamamlanan iş: {count} ({percent}%)"
+   "tr": "Tamamlanan iş: {count} (%{percent})"
   },
   "activeWork": {
    "en": "Active work: {count} ({percent}%)",
-   "tr": "Etkin iş: {count} ({percent}%)"
+   "tr": "Etkin iş: {count} (%{percent})"
   },
   "pendingWork": {
    "en": "Work to start: {count} ({percent}%)",
-   "tr": "Başlayacak iş: {count} ({percent}%)"
+   "tr": "Başlayacak iş: {count} (%{percent})"
   },
   "blockedWork": {
    "en": "Blocked work: {count} ({percent}%)",
-   "tr": "Engellenen iş: {count} ({percent}%)"
+   "tr": "Engellenen iş: {count} (%{percent})"
   },
   "title": {
    "en": "Timeline",
@@ -21709,6 +21709,216 @@
   "pauseRequest": {
    "en": "At a safe checkpoint, pause active and pending tasks in this scope and record why. Keep saved progress and existing blockers. Continue other requested work if any, or finish the turn.",
    "tr": "Güvenli bir kontrol noktasında bu kapsamdaki etkin ve bekleyen görevleri duraklatın ve nedenini kaydedin. Kaydedilmiş ilerlemeyi ve mevcut engelleri koruyun. Varsa istenen diğer işlere devam edin, yoksa turu bitirin."
+  }
+ },
+ "inspectorLauncher": {
+  "empty": {
+   "en": "No captured stalls",
+   "tr": "Yakalanmış takılma yok"
+  },
+  "failed": {
+   "en": "Could not load captures",
+   "tr": "Kayıtlar yüklenemedi"
+  },
+  "heading": {
+   "en": "Captured stalls",
+   "tr": "Yakalanan takılmalar"
+  },
+  "launcher": {
+   "en": "NodeJS inspector and Host CPU captures",
+   "tr": "NodeJS inspector ve Host CPU kayıtları"
+  },
+  "launcherUnread": {
+   "en": "NodeJS inspector and Host CPU captures, {count} not viewed",
+   "tr": "NodeJS inspector ve Host CPU kayıtları, {count} tanesi görüntülenmedi"
+  },
+  "loading": {
+   "en": "Loading captures",
+   "tr": "Kayıtlar yükleniyor"
+  },
+  "openPanel": {
+   "en": "Open NodeJS inspector",
+   "tr": "NodeJS inspector'ı aç"
+  },
+  "refresh": {
+   "en": "Refresh",
+   "tr": "Yenile"
+  },
+  "capturedAt": {
+   "en": "{date} {time}",
+   "tr": "{date} {time}"
+  },
+  "date": {
+   "en": "{year}-{month}-{day}",
+   "tr": "{year}-{month}-{day}"
+  },
+  "time": {
+   "en": "{hour}:{minute}:{second}",
+   "tr": "{hour}:{minute}:{second}"
+  },
+  "milliseconds": {
+   "en": "ms",
+   "tr": "ms"
+  }
+ },
+ "inspectorPanel": {
+  "close": {
+   "en": "Collapse",
+   "tr": "Daralt"
+  },
+  "panelError": {
+   "en": "This panel failed to render.",
+   "tr": "Bu panel oluşturulamadı."
+  },
+  "resize": {
+   "en": "Resize NodeJS inspector panel",
+   "tr": "NodeJS inspector panelini yeniden boyutlandır"
+  },
+  "retry": {
+   "en": "Retry",
+   "tr": "Yeniden dene"
+  },
+  "tabError": {
+   "en": "This tab failed to render.",
+   "tr": "Bu sekme oluşturulamadı."
+  },
+  "tabsLabel": {
+   "en": "Developer tools views",
+   "tr": "Geliştirici araçları görünümleri"
+  },
+  "toggle": {
+   "en": "Toggle NodeJS inspector",
+   "tr": "NodeJS inspector'ı aç/kapat"
+  },
+  "frameTitle": {
+   "en": "NodeJS inspector",
+   "tr": "NodeJS inspector"
+  },
+  "title": {
+   "en": "NodeJS inspector",
+   "tr": "NodeJS inspector"
+  }
+ },
+ "inspectorSettings": {
+  "captureFetch": {
+   "en": "Record Host fetch requests",
+   "tr": "Host fetch isteklerini kaydet"
+  },
+  "captureFetchHint": {
+   "en": "Records every Host fetch call with its request and response headers and bodies for the Network panel; turning it off keeps the requests already recorded.",
+   "tr": "Ağ paneli için her Host fetch çağrısını istek ve yanıt başlıkları ve gövdeleriyle birlikte kaydeder; kapatıldığında önceden kaydedilen istekler korunur."
+  },
+  "invalidDuration": {
+   "en": "Enter a whole number of milliseconds, at least 1, or leave blank to use the default.",
+   "tr": "En az 1 olacak şekilde tam sayı milisaniye girin veya varsayılanı kullanmak için boş bırakın."
+  },
+  "invalidHeartbeatOrder": {
+   "en": "Must be smaller than the stall threshold. Lower this value or raise the threshold.",
+   "tr": "Takılma eşiğinden küçük olmalı. Bu değeri düşürün veya eşiği yükseltin."
+  },
+  "invalidMaxProfiles": {
+   "en": "Enter a whole number from 1 to {max}, or leave blank to use the default.",
+   "tr": "1 ile {max} arasında tam sayı girin veya varsayılanı kullanmak için boş bırakın."
+  },
+  "invalidThresholdOrder": {
+   "en": "Must be larger than the heartbeat interval. Raise this value or lower the interval.",
+   "tr": "Kalp atışı aralığından büyük olmalı. Bu değeri yükseltin veya aralığı düşürün."
+  },
+  "maxStallProfiles": {
+   "en": "Retained captures",
+   "tr": "Saklanan kayıtlar"
+  },
+  "maxStallProfilesHint": {
+   "en": "How many captures the inspector keeps, at most {max}; lowering it removes the oldest captures.",
+   "tr": "Denetçinin en fazla kaç kayıt saklayacağı: {max}; düşürüldüğünde en eski kayıtlar silinir."
+  },
+  "networkSection": {
+   "en": "Network",
+   "tr": "Ağ"
+  },
+  "overridden": {
+   "en": "Overridden",
+   "tr": "Geçersiz kılındı"
+  },
+  "profileStalls": {
+   "en": "Capture Host stalls",
+   "tr": "Host takılmalarını yakala"
+  },
+  "profileStallsHint": {
+   "en": "Continuously profiles the Host main thread and keeps the CPU profile that covers each stall as a capture. The limits below apply only while this is on; turning it off deletes the captures already kept.",
+   "tr": "Host ana iş parçacığını sürekli profiller ve her takılmayı kapsayan CPU profilini kayıt olarak saklar. Aşağıdaki sınırlar yalnızca bu açıkken geçerlidir; kapatıldığında saklanan kayıtlar silinir."
+  },
+  "readOnly": {
+   "en": "This deployment stores settings read-only.",
+   "tr": "Bu kurulum ayarları salt okunur saklar."
+  },
+  "reset": {
+   "en": "Reset to default",
+   "tr": "Varsayılana dön"
+  },
+  "save": {
+   "en": "Save",
+   "tr": "Kaydet"
+  },
+  "saveFailed": {
+   "en": "The deployment did not accept these values; they were left for you to correct.",
+   "tr": "Kurulum bu değerleri kabul etmedi; düzeltmeniz için bırakıldı."
+  },
+  "saving": {
+   "en": "Saving…",
+   "tr": "Kaydediliyor…"
+  },
+  "stallHeartbeat": {
+   "en": "Heartbeat interval (ms)",
+   "tr": "Kalp atışı aralığı (ms)"
+  },
+  "stallHeartbeatHint": {
+   "en": "How often the Host main thread is checked for a stall. Must be smaller than the stall threshold; a smaller interval measures stall length more precisely.",
+   "tr": "Host ana iş parçacığının takılma için ne sıklıkla denetleneceği. Takılma eşiğinden küçük olmalı; daha küçük aralık takılma süresini daha kesin ölçer."
+  },
+  "stallMaxCapture": {
+   "en": "Capture ongoing stalls after (ms)",
+   "tr": "Süren takılmaları şu süreden sonra yakala (ms)"
+  },
+  "stallMaxCaptureHint": {
+   "en": "A stall is normally captured when it ends. One still in progress after this long is captured at that point, without waiting for it to end.",
+   "tr": "Takılma normalde bittiğinde yakalanır. Bu süreden sonra hâlâ sürüyorsa bitmesi beklenmeden o an yakalanır."
+  },
+  "stallSection": {
+   "en": "Stall capture",
+   "tr": "Takılma yakalama"
+  },
+  "stallThreshold": {
+   "en": "Stall threshold (ms)",
+   "tr": "Takılma eşiği (ms)"
+  },
+  "stallThresholdHint": {
+   "en": "A Host main thread that does not respond for longer than this counts as stalled.",
+   "tr": "Host ana iş parçacığı bu süreden uzun yanıt vermezse takılmış sayılır."
+  },
+  "stallWindow": {
+   "en": "Profile window (ms)",
+   "tr": "Profil penceresi (ms)"
+  },
+  "stallWindowHint": {
+   "en": "While no stall occurs, the profile restarts after this long, so a capture includes at most about this much time before its stall.",
+   "tr": "Takılma olmadığında profil bu süre sonunda yeniden başlar; böylece bir kayıt takılmasından önceki en fazla bu kadar süreyi kapsar."
+  },
+  "summary": {
+   "en": "Choose what the inspector records and how it captures Host stalls.",
+   "tr": "Denetçinin neyi kaydedeceğini ve Host takılmalarını nasıl yakalayacağını seçin."
+  },
+  "traceSkill": {
+   "en": "Offer the inspector-trace skill",
+   "tr": "inspector-trace becerisini sun"
+  },
+  "traceSkillHint": {
+   "en": "Adds the inspector-trace skill, which reads captured stalls, to the skill catalog of every Agent.",
+   "tr": "Yakalanan takılmaları okuyan inspector-trace becerisini her ajanın beceri kataloğuna ekler."
+  },
+  "unavailable": {
+   "en": "This plugin is not loaded, so it cannot be configured right now.",
+   "tr": "Bu eklenti yüklü değil, bu yüzden şu anda yapılandırılamıyor."
   }
  }
 }
