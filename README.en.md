@@ -5,7 +5,7 @@ Turkish (`tr`) interface pack for the DeepSeek Harness (DSH) web GUI. 88 namespa
 service — no core files are touched.
 
 ```sh
-git clone https://github.com/<USER>/dsh-turkish.git
+git clone https://github.com/hcsolakoglu/dsh-turkish.git
 dsh plugin --profile web add ./dsh-turkish
 ```
 

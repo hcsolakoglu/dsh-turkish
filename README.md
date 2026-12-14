@@ -19,14 +19,14 @@ dokunmaz, bir istemci eklentisi olarak kurulur ve **Ayarlar → Genel → Dil** 
 Depoyu klonlayıp yerel dizinden kurmak en güvenilir yoldur:
 
 ```sh
-git clone https://github.com/<KULLANICI>/dsh-turkish.git
+git clone https://github.com/hcsolakoglu/dsh-turkish.git
 dsh plugin --profile web add ./dsh-turkish
 ```
 
 Doğrudan GitHub'dan (pinli etiket önerilir; `main` dalı değişebilir):
 
 ```sh
-dsh plugin --profile web add "github:<KULLANICI>/dsh-turkish#v0.1.0"
+dsh plugin --profile web add "github:hcsolakoglu/dsh-turkish#v0.1.0"
 ```
 
 Sürüm arşiviyle (proxy/git sorunlarında): Releases sayfasındaki `dsh-turkish-0.1.0.tgz`
@@ -46,7 +46,7 @@ Dil → Türkçe** seç. Arayüz anında değişir, seçim profilin `cordis.patc
 
 ```sh
 dsh plugin --profile web remove dsh-turkish
-dsh plugin --profile web add "github:<KULLANICI>/dsh-turkish#vX.Y.Z"
+dsh plugin --profile web add "github:hcsolakoglu/dsh-turkish#vX.Y.Z"
 ```
 
 DSH yükselttikten sonra paket henüz o sürüme güncellenmemişse: eklenti kapanmaz, yeni eklenen
