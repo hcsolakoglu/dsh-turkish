@@ -45,7 +45,7 @@ test('registers the language and every namespace', () => {
   assert.deepEqual(log.languages, [{ id: 'tr', label: 'Türkçe', fallback: 'en' }])
   assert.equal(log.namespaces.size, 91)
   const strings = [...log.namespaces.values()].reduce((a, d) => a + Object.keys(d).length, 0)
-  assert.equal(strings, 5435)
+  assert.equal(strings, 5450)
 })
 
 test('a conflicting language registration does not abort dictionary registration', () => {

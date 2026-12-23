@@ -937,6 +937,10 @@
   "rememberChoiceForApp": {
    "en": "Remember my choice for this app",
    "tr": "Bu uygulama için seçimimi hatırla"
+  },
+  "rejectCountdown": {
+   "en": "Reject ({seconds}s)",
+   "tr": "Reddet ({seconds} sn)"
   }
  },
  "chat": {
@@ -14007,6 +14011,10 @@
   "plan.discuss": {
    "en": "Request changes",
    "tr": "Sohbette konuş"
+  },
+  "wait.rejectCountdown": {
+   "en": "Rejecting in {seconds}s",
+   "tr": "{seconds} sn içinde reddedilecek"
   }
  },
  "workflowRun": {
@@ -15187,6 +15195,58 @@
   "apps.finished": {
    "en": "Finished",
    "tr": "Tamamlandı"
+  },
+  "firstUse.title": {
+   "en": "New feature: computer use",
+   "tr": "Yeni özellik: bilgisayar kullanımı"
+  },
+  "firstUse.lead": {
+   "en": "DeepSeek Harness can now operate desktop apps for you.",
+   "tr": "DeepSeek Harness artık masaüstü uygulamalarını sizin yerinize kullanabilir."
+  },
+  "firstUse.macosPermissions": {
+   "en": "Computer use needs the Accessibility and Screen Recording permissions. Open Plugin settings and grant them before you start.",
+   "tr": "Bilgisayar kullanımı, Erişilebilirlik ve Ekran Kaydı izinlerini gerektirir. Başlamadan önce Eklenti ayarlarını açıp bu izinleri verin."
+  },
+  "firstUse.approvalLabel": {
+   "en": "Per-app approval",
+   "tr": "Uygulama başına onay"
+  },
+  "firstUse.approvalBody": {
+   "en": "You'll be asked to approve any app before the agent accesses it.",
+   "tr": "Ajan bir uygulamaya erişmeden önce sizden onay istenir."
+  },
+  "firstUse.backgroundLabel": {
+   "en": "Background first",
+   "tr": "Öncelik arka planda"
+  },
+  "firstUse.backgroundBody": {
+   "en": "Actions run in the background whenever possible and won't take over your mouse or keyboard unless you allow it.",
+   "tr": "İşlemler mümkün olduğunca arka planda çalışır; siz izin vermedikçe farenizin veya klavyenizin denetimini ele geçirmez."
+  },
+  "firstUse.stopLabel": {
+   "en": "Stop anytime",
+   "tr": "İstediğiniz zaman durdurun"
+  },
+  "firstUse.stopBody": {
+   "en": "Pressing Stop in the conversation stops all operations.",
+   "tr": "Sohbette Durdur düğmesine bastığınızda tüm işlemler durur."
+  },
+  "firstUse.settingsHint": {
+   "en": "In Plugins → Computer use, you can turn this feature on or off and configure app permissions and preferences.",
+   "tr": "Eklentiler → Bilgisayar kullanımı bölümünde bu özelliği açıp kapatabilir, uygulama izinlerini ve tercihleri yapılandırabilirsiniz."
+  },
+  "firstUse.openSettings": {
+   "en": "Plugin settings",
+   "tr": "Eklenti ayarları"
+  },
+  "firstUse.acknowledge": {
+   "en": "Got it",
+   "tr": "Anladım"
+  },
+  "firstUse.acknowledgeCountdown": {
+   "en": "Got it ({seconds}s)",
+   "tr": "Anladım ({seconds} sn)"
   }
  },
  "deepseekChatImport": {

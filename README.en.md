@@ -1,7 +1,7 @@
 # dsh-turkish
 
-Turkish (`tr`) interface pack for the DeepSeek Harness (DSH) web GUI. 88 namespaces,
-5,435 translated strings, installed as an ordinary client plugin through DSH's own locale
+Turkish (`tr`) interface pack for the DeepSeek Harness (DSH) web GUI. 91 namespaces,
+5,450 translated strings, installed as an ordinary client plugin through DSH's own locale
 service — no core files are touched.
 
 ```sh

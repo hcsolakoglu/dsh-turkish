@@ -5,13 +5,13 @@
 [![CI](https://github.com/hcsolakoglu/dsh-turkish/actions/workflows/ci.yml/badge.svg)](https://github.com/hcsolakoglu/dsh-turkish/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/hcsolakoglu/dsh-turkish?display_name=tag)](https://github.com/hcsolakoglu/dsh-turkish/releases)
 [![Coverage](https://img.shields.io/badge/kapsam-100%25-brightgreen)]()
-[![DSH](https://img.shields.io/badge/DSH-0.3.0--rc.2-blue)]()
+[![DSH](https://img.shields.io/badge/DSH-0.3.0--rc.4-blue)]()
 [![License](https://img.shields.io/github/license/hcsolakoglu/dsh-turkish)](LICENSE)
 
 
 **DeepSeek Harness (DSH) Türkçe dil paketi.** DSH'nin web arayüzünü Türkçeye çeviren, tek komutla
 kurulan bir istemci eklentisi. Türkçe arayüz arayan DSH kullanıcıları için **91 namespace ve
-5.435 dize** ile tam kapsam sunar; kurulum `dsh plugin --profile web add` ile yapılır, npm paketi
+5.450 dize** ile tam kapsam sunar; kurulum `dsh plugin --profile web add` ile yapılır, npm paketi
 yoktur, çalışma zamanı bağımlılığı yoktur.
 
 DeepSeek Harness (`dsh`) web arayüzünün **Türkçe** dil paketi. DSH'nin kendi yerelleştirme
@@ -24,11 +24,11 @@ dokunmaz, bir istemci eklentisi olarak kurulur ve **Ayarlar → Genel → Dil** 
 
 | | |
 |---|---|
-| Kapsam | **91 namespace · 5.435 dize** — 5.257 çeviri + 178 bilinçli İngilizce (DSH 0.3.0-rc.2) |
+| Kapsam | **91 namespace · 5.450 dize** — 5.274 çeviri + 176 bilinçli İngilizce (DSH 0.3.0-rc.4) |
 | Dil kimliği | `tr` (fallback: `en`) |
 | Çalışma zamanı bağımlılığı | yok, kurulum betiği yok |
 | Lisans | MIT |
-| Desteklenen DSH | `^0.3.0-rc.2` (0.3.x) |
+| Desteklenen DSH | `^0.3.0-rc.4` (0.3.x) |
 | Node | `^24.22.3 \|\| >=26.13.1` (DSH ile aynı) |
 
 ## Kurulum
@@ -43,15 +43,15 @@ dsh plugin --profile web add ./dsh-turkish
 Doğrudan GitHub'dan (pinli etiket önerilir; `main` dalı değişebilir):
 
 ```sh
-dsh plugin --profile web add "github:hcsolakoglu/dsh-turkish#v0.1.0"
+dsh plugin --profile web add "github:hcsolakoglu/dsh-turkish#v0.1.1"
 ```
 
 Sürüm arşiviyle (proxy/git sorunlarında; `github:` kurulumu git ve GitHub erişimi gerektirir,
-kurumsal proxy arkasında `HTTPS_PROXY` ayarlayın): Releases sayfasındaki `dsh-turkish-0.1.0.tgz`
+kurumsal proxy arkasında `HTTPS_PROXY` ayarlayın): Releases sayfasındaki `dsh-turkish-0.1.1.tgz`
 dosyasını indirip
 
 ```sh
-dsh plugin --profile web add ./dsh-turkish-0.1.0.tgz
+dsh plugin --profile web add ./dsh-turkish-0.1.1.tgz
 ```
 
 Kurulumdan sonra DSH'yi yeniden başlat (`dsh --profile web`) ve tarayıcıda **Ayarlar → Genel →

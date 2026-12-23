@@ -1,11 +1,11 @@
 {
   "name": "dsh-turkish",
-  "version": "0.1.0",
-  "description": "DeepSeek Harness (DSH) web arayüzü için Türkçe dil paketi — 91 namespace, 5.435 dize. Turkish language pack for DSH.",
+  "version": "0.1.1",
+  "description": "DeepSeek Harness (DSH) web arayüzü için Türkçe dil paketi — 91 namespace, 5.450 dize. Turkish language pack for DSH.",
   "license": "MIT",
   "type": "module",
   "engines": {
-    "dsh": "^0.3.0-rc.2",
+    "dsh": "^0.3.0-rc.4",
     "node": "^24.22.3 || >=26.13.1"
   },
   "exports": {
