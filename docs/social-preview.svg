@@ -12,8 +12,8 @@
   <rect x="88" y="130" width="48" height="6" rx="3" fill="#fff" opacity="0.9"/>
   <text x="196" y="140" font-family="DejaVu Sans, sans-serif" font-size="52" font-weight="bold" fill="#ffffff">dsh-turkish</text>
   <text x="198" y="186" font-family="DejaVu Sans, sans-serif" font-size="26" fill="#9fb0c7">DeepSeek Harness için Türkçe dil paketi</text>
-  <text x="66" y="290" font-family="DejaVu Sans, sans-serif" font-size="34" fill="#ffffff">91 namespace · 5.435 dize · %100 kapsam</text>
+  <text x="66" y="290" font-family="DejaVu Sans, sans-serif" font-size="34" fill="#ffffff">91 namespace · 5.450 dize · %100 kapsam</text>
   <text x="66" y="346" font-family="DejaVu Sans, sans-serif" font-size="26" fill="#9fb0c7">Ayarlar → Genel → Dil → Türkçe</text>
-  <text x="66" y="402" font-family="DejaVu Sans, sans-serif" font-size="26" fill="#9fb0c7">dsh plugin --profile web add github:hcsolakoglu/dsh-turkish#v0.1.0</text>
-  <text x="66" y="534" font-family="DejaVu Sans, sans-serif" font-size="24" fill="#6f8098">MIT · DSH 0.3.0-rc.2 · deterministic bundle · offline audit</text>
+  <text x="66" y="402" font-family="DejaVu Sans, sans-serif" font-size="26" fill="#9fb0c7">dsh plugin --profile web add github:hcsolakoglu/dsh-turkish#v0.1.1</text>
+  <text x="66" y="534" font-family="DejaVu Sans, sans-serif" font-size="24" fill="#6f8098">MIT · DSH 0.3.0-rc.4 · deterministic bundle · offline audit</text>
 </svg>

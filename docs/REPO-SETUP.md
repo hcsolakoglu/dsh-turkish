@@ -8,7 +8,7 @@ indekslemesi (README metni) üzerinden gelir. Aşağıdaki ayarlar bir kez yapı
 ```sh
 cd dsh-turkish
 gh repo create dsh-turkish --public \
-  --description "DeepSeek Harness (DSH) web arayüzü için Türkçe dil paketi — 88 namespace, 5.435 dize. Turkish language pack for DSH." \
+  --description "DeepSeek Harness (DSH) web arayüzü için Türkçe dil paketi — 91 namespace, 5.450 dize. Turkish language pack for DSH." \
   --source=. --remote=origin --push
 ```
 
