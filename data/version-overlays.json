@@ -1,0 +1,982 @@
+{
+ "0.3": {
+  "connectors": {
+   "import.blocked.environment": {
+    "en": "It runs in the Codex environment {detail}, not on this computer.",
+    "tr": "Bu bilgisayarda değil, Codex ortamında ({detail}) çalışıyor."
+   },
+   "import.confirm": {
+    "en": "Import {count}",
+    "tr": "{count} öğeyi içe aktar"
+   }
+  },
+  "conversation": {
+   "tool.title.listAgents": {
+    "en": "List subagents",
+    "tr": "Alt ajanları listele"
+   }
+  },
+  "cotTranslation": {
+   "providerUnavailable": {
+    "en": "This provider is unavailable. Configure your DeepSeek account or official API provider, or choose an available service.",
+    "tr": "Bu sağlayıcı kullanılamıyor. DeepSeek hesabınızı veya resmî API sağlayıcınızı yapılandırın ya da kullanılabilir bir hizmet seçin."
+   }
+  },
+  "directory-browser": {
+   "browser.title": {
+    "en": "Select Workspace Directory",
+    "tr": "Çalışma alanı dizinini seçin"
+   }
+  },
+  "execHost": {
+   "bootstrapFailed": {
+    "en": "The execution-host daemon could not be installed or started on {host}. Check the SSH connection and permissions for the daemon path, and confirm its directory is writable.",
+    "tr": "Yürütme host'u daemon'u {host} üzerine kurulamadı veya başlatılamadı. SSH bağlantısını ve daemon yolu için izinleri denetleyin, dizinin yazılabilir olduğunu doğrulayın."
+   },
+   "daemonIncompatible": {
+    "en": "The execution-host daemon on {host} is incompatible. Upgrade the Harness or the daemon so both ends use a compatible version, or choose a different daemon path.",
+    "tr": "{host} üzerindeki yürütme host'u daemon'u uyumsuz. Her iki tarafın uyumlu bir sürüm kullanması için Harness'ı veya daemon'u yükseltin ya da farklı bir daemon yolu seçin."
+   },
+   "directoryReadFailed": {
+    "en": "Couldn’t read {path} on {host}. Check that the execution host is reachable and the directory is readable.",
+    "tr": "{host} üzerindeki {path} okunamadı. Yürütme host'una erişilebildiğini ve dizinin okunabilir olduğunu denetleyin."
+   },
+   "hostReadFailed": {
+    "en": "Couldn’t read the home directory on {host}. Check that the execution host is reachable and the directory is readable.",
+    "tr": "{host} üzerindeki ev dizini okunamadı. Yürütme host'una erişilebildiğini ve dizinin okunabilir olduğunu denetleyin."
+   },
+   "label": {
+    "en": "Local machine",
+    "tr": "Yerel makine"
+   },
+   "missingDirectory": {
+    "en": "{path} is missing or is not a directory. Enter a different directory path.",
+    "tr": "{path} yok veya bir dizin değil. Farklı bir dizin yolu girin."
+   },
+   "nodeBootstrapFailed": {
+    "en": "Could not install Node.js on {host}. Check bootstrap.node.version and bootstrap.node.sources, or set bootstrap.node.file to a local executable for that host.",
+    "tr": "{host} üzerine Node.js kurulamadı. bootstrap.node.version ve bootstrap.node.sources ayarlarını denetleyin veya o host için bootstrap.node.file ayarını yerel bir çalıştırılabilir dosyaya ayarlayın."
+   },
+   "nodeNotFound": {
+    "en": "Node.js was not found on {host}. Install a supported Node.js version or point the host’s node option at an executable.",
+    "tr": "{host} üzerinde Node.js bulunamadı. Desteklenen bir Node.js sürümü kurun veya host'un node seçeneğini bir çalıştırılabilir dosyaya yönlendirin."
+   },
+   "nodeUnsupported": {
+    "en": "The Node.js version on {host} is unsupported. Install a supported version or point the host’s node option at another executable.",
+    "tr": "{host} üzerindeki Node.js sürümü desteklenmiyor. Desteklenen bir sürüm kurun veya host'un node seçeneğini başka bir çalıştırılabilir dosyaya yönlendirin."
+   },
+   "sshDependencyMissing": {
+    "en": "An SSH or Node.js dependency is missing. Check the local OpenSSH client and the Node.js installation on {host}.",
+    "tr": "Bir SSH veya Node.js bağımlılığı eksik. Yerel OpenSSH istemcisini ve {host} üzerindeki Node.js kurulumunu denetleyin."
+   },
+   "tipHost": {
+    "en": "Tool calls run on {host} in {cwd}. The file tree, terminals, and diffs in this window keep showing the project on the local machine.",
+    "tr": "Araç çağrıları {host} üzerinde, {cwd} dizininde çalışır. Bu penceredeki dosya ağacı, terminaller ve farklar yerel makinedeki projeyi göstermeye devam eder."
+   },
+   "tipLocal": {
+    "en": "Tool calls run on the local machine",
+    "tr": "Araç çağrıları yerel makinede çalışır"
+   },
+   "tipStale": {
+    "en": "Tool calls run on {handle} in {cwd}. This Host no longer lists that execution host.",
+    "tr": "Araç çağrıları {handle} üzerinde, {cwd} dizininde çalışır. Bu Host, söz konusu yürütme host'unu artık listelemiyor."
+   }
+  },
+  "liveshare": {
+   "viewer.reason.source-write-unavailable": {
+    "en": "This Host could not confine the shared Session, so it cannot drive it",
+    "tr": "Bu Host paylaşılan oturumu sınırlayamadığı için onu yönlendiremiyor"
+   }
+  },
+  "pluginManager": {
+   "basicTitle": {
+    "en": "Built-in plugin settings",
+    "tr": "Yerleşik eklenti ayarları"
+   },
+   "bundlesTitle": {
+    "en": "Installed plugins",
+    "tr": "Yüklü eklentiler"
+   },
+   "extensionsTitle": {
+    "en": "Experimental plugins",
+    "tr": "Deneysel eklentiler"
+   },
+   "failedDisable": {
+    "en": "Could not disable: {reason}",
+    "tr": "Devre dışı bırakılamadı: {reason}"
+   },
+   "failedEnable": {
+    "en": "Could not enable: {reason}",
+    "tr": "Etkinleştirilemedi: {reason}"
+   },
+   "failedRowDisable": {
+    "en": "Could not disable the component: {reason}",
+    "tr": "Bileşen devre dışı bırakılamadı: {reason}"
+   },
+   "failedRowEnable": {
+    "en": "Could not enable the component: {reason}",
+    "tr": "Bileşen etkinleştirilemedi: {reason}"
+   },
+   "failedUninstall": {
+    "en": "Could not uninstall: {reason}",
+    "tr": "Kaldırılamadı: {reason}"
+   },
+   "installedTab": {
+    "en": "Installed",
+    "tr": "Yüklü"
+   },
+   "reasonUnsupportedPlatformList": {
+    "en": "This plugin only supports {platforms}.",
+    "tr": "Bu eklenti yalnızca {platforms} destekliyor."
+   },
+   "versionsTitle": {
+    "en": "Versions",
+    "tr": "Sürümler"
+   }
+  },
+  "pluginRecommendations": {
+   "official": {
+    "en": "Official",
+    "tr": "Resmî"
+   }
+  },
+  "schedule.manager": {
+   "detail.instruction": {
+    "en": "Automation task instruction",
+    "tr": "Otomasyon görevi talimatı"
+   },
+   "detail.name": {
+    "en": "Automation task name",
+    "tr": "Otomasyon görevi adı"
+   },
+   "host.project": {
+    "en": "Linked workspace",
+    "tr": "Bağlı çalışma alanı"
+   },
+   "host.target": {
+    "en": "Run in",
+    "tr": "Çalıştırma yeri"
+   },
+   "host.targetNew": {
+    "en": "New session for every run",
+    "tr": "Her çalıştırma için yeni oturum"
+   },
+   "host.targetNewOnce": {
+    "en": "Create a session and reuse it",
+    "tr": "Bir oturum oluştur ve onu yeniden kullan"
+   }
+  },
+  "sessionPanel": {
+   "project.actions": {
+    "en": "Working folder actions",
+    "tr": "Çalışma klasörü eylemleri"
+   },
+   "project.label": {
+    "en": "Working folder",
+    "tr": "Çalışma klasörü"
+   }
+  },
+  "settings.agentPreset": {
+   "guidePtcExplanation": {
+    "en": "### How tools are called\n\nPTC means Programmatic Tool Calling. In this built-in preset, the agent uses run_code to write a TypeScript program that calls tools through a generated SDK. The program can use loops, conditions, error handling, and concurrent calls where appropriate.\n\n### What reaches the model\n\nTool results first reach the program, which can filter and combine them. The model receives what the program prints or returns; image results are attached separately. Nested tool calls are still recorded and remain subject to tool permissions.\n\n### Compared with Standard mode\n\nBoth modes can handle coding and batch tasks. Standard mode exposes individual tools directly; PTC organizes tool calls in code. The current PTC preset leaves the workflow tool disabled. Speed and token use depend on the task and how the program handles its results.",
+    "tr": "### Araçlar nasıl çağrılır\n\nPTC, Programmatic Tool Calling kısaltmasıdır. Bu yerleşik ön ayarda ajan, araçları oluşturulmuş bir SDK üzerinden çağıran bir TypeScript programı yazmak için run_code kullanır. Program, uygun yerlerde döngüler, koşullar, hata işleme ve eşzamanlı çağrılar kullanabilir.\n\n### Modele neler ulaşır\n\nAraç sonuçları önce programa ulaşır; program bunları filtreleyip birleştirebilir. Model, programın yazdırdığı veya döndürdüğü çıktıyı alır; görüntü sonuçları ayrı olarak eklenir. İç içe araç çağrıları yine de kaydedilir ve araç izinlerine tabi kalır.\n\n### Standart modla karşılaştırma\n\nHer iki mod da kodlama ve toplu görevlerle başa çıkabilir. Standart mod tek tek araçları doğrudan sunar; PTC araç çağrılarını kod içinde düzenler. Mevcut PTC ön ayarı iş akışı aracını devre dışı bırakır. Hız ve token kullanımı, göreve ve programın sonuçlarını nasıl işlediğine bağlıdır."
+   },
+   "guideStandardExplanation": {
+    "en": "### How it works\n\nThe agent calls tools directly to read and edit files, search, and run terminal commands. It includes Skills, planning, goals, subagents, workflows, plugin management, read-only runtime inspection, and context compaction.\n\nFor questions about DSH and plugin or preset work you request, the dsh-doc skill guides the agent to the installed documentation and source. Its instructions load only when requested or relevant; loading it does not change files, tools, or the profile.\n\n### When to choose it\n\nStart here for everyday coding, file work, and research. Standard mode can also write scripts and process files in batches. PTC changes how tool calls are organized; it is not required for batch tasks.",
+    "tr": "### Nasıl çalışır\n\nAjan, dosyaları okumak ve düzenlemek, arama yapmak ve terminal komutları çalıştırmak için araçları doğrudan çağırır. Beceriler, planlama, hedefler, alt ajanlar, iş akışları, eklenti yönetimi, salt okunur çalışma zamanı incelemesi ve bağlam sıkıştırma içerir.\n\nDSH ile ilgili sorularda ve istediğiniz eklenti veya ön ayar çalışmalarında dsh-doc becerisi, ajanı kurulu belgelere ve kaynak koduna yönlendirir. Yönergeleri yalnızca istendiğinde veya ilgili olduğunda yüklenir; yüklenmesi dosyaları, araçları veya profili değiştirmez.\n\n### Ne zaman seçmeli\n\nGünlük kodlama, dosya çalışmaları ve araştırma için buradan başlayın. Standart mod ayrıca betik yazabilir ve dosyaları toplu olarak işleyebilir. PTC, araç çağrılarının nasıl düzenlendiğini değiştirir; toplu görevler için gerekli değildir."
+   }
+  },
+  "settings.models": {
+   "modelReasoningHelpText": {
+    "en": "The API value is sent in the request's reasoning-effort field, such as OpenAI's reasoning_effort. It defaults to the level name; where the model provider's API documentation specifies a different value, follow it. Add Off only for a model that can turn reasoning off; it needs no value, and a value already written in the configuration is kept and sent.",
+    "tr": "API değeri, isteğin reasoning-effort alanında gönderilir (ör. OpenAI'nın reasoning_effort alanı). Varsayılan olarak düzeyin adı kullanılır; sağlayıcının API belgeleri farklı bir değer belirtiyorsa ona uyun. Off seçeneğini yalnızca akıl yürütmeyi kapatabilen bir model için ekleyin; bir değer gerektirmez, yapılandırmada zaten yazılı olan değer korunur ve gönderilir."
+   },
+   "modelReasoningOffValuePlaceholder": {
+    "en": "Turns reasoning off",
+    "tr": "Akıl yürütmeyi kapatır"
+   },
+   "welcomeBody": {
+    "en": "DeepSeek Harness 0.2 is still in preview, and many areas need continued improvement and refinement. We welcome feedback and suggestions from all developers and users. The new desktop app now targets a broad range of users, while developer-related advanced features can be enabled in the settings. DeepSeek Harness’s product features and plugin APIs are expected to continue rapid iteration and evolution, and will gradually stabilize over time.\n\nWe look forward to exploring the limits of intelligence together with users and developers around the world, building on open-source, reusable, and composable infrastructure. We welcome everyone to bring their ideas to life with DeepSeek Harness and participate in the community to enrich the plugin ecosystem.",
+    "tr": "DeepSeek Harness 0.2 hâlâ önizleme aşamasındadır ve birçok alanda sürekli iyileştirme ve geliştirmeye ihtiyaç duyuyor. Tüm geliştiricilerden ve kullanıcılardan geri bildirim ve öneriler bekliyoruz. Yeni masaüstü uygulaması artık geniş bir kullanıcı kitlesini hedefliyor; geliştiricilere yönelik ileri düzey özellikler ayarlardan etkinleştirilebilir. DeepSeek Harness'ın ürün özelliklerinin ve eklenti API'lerinin hızla yinelemeye ve evrilmeye devam etmesi, zamanla kademeli olarak kararlı hale gelmesi bekleniyor.\n\nAçık kaynaklı, yeniden kullanılabilir ve birleştirilebilir bir altyapı üzerinde, dünya genelindeki kullanıcılarla ve geliştiricilerle birlikte zekânın sınırlarını keşfetmeyi sabırsızlıkla bekliyoruz. Herkesi fikirlerini DeepSeek Harness ile hayata geçirmeye ve eklenti ekosistemini zenginleştirmek için topluluğa katılmaya davet ediyoruz."
+   }
+  },
+  "settings.subagent": {
+   "subagentModelSelectionLoadFailed": {
+    "en": "Models could not be loaded.",
+    "tr": "Modeller yüklenemedi."
+   }
+  },
+  "settings.webSearch": {
+   "providersFailed": {
+    "en": "Couldn't load the provider list, so this menu may be incomplete.",
+    "tr": "Sağlayıcı listesi yüklenemedi, bu yüzden bu menü eksik olabilir."
+   }
+  },
+  "timeline": {
+   "basePromptHint": {
+    "en": "Keep progress short and useful. Summaries run in the background with the session’s provider and model.",
+    "tr": "İlerlemeyi kısa ve yararlı tutun. Özetler, oturumun sağlayıcısı ve modeliyle arka planda çalışır."
+   },
+   "reportsEnabledHint": {
+    "en": "Reports are written in the background by the session’s model and use extra tokens. Saved reports stay available when this is off.",
+    "tr": "Raporlar, oturumun modeli tarafından arka planda yazılır ve ek token kullanır. Bu kapalıyken kaydedilmiş raporlar kullanılabilir kalır."
+   }
+  },
+  "workspace": {
+   "search.placeholder": {
+    "en": "Search session names",
+    "tr": "Oturumları ara…"
+   }
+  }
+ },
+ "0.2.2": {
+  "conversation": {
+   "tool.title.code": {
+    "en": "Code",
+    "tr": "Kod"
+   }
+  },
+  "cuaPermissions": {
+   "accessibilityPermission": {
+    "en": "In System Settings, allow {application} to read interface controls, click, and type.",
+    "tr": "Sistem Ayarları bölümünde {application} uygulamasının arayüz denetimlerini okumasına, tıklamasına ve yazmasına izin verin."
+   },
+   "accessibilityUse": {
+    "en": "Read interface controls, click, and type.",
+    "tr": "Arayüz denetimlerini oku, tıkla ve yaz."
+   },
+   "allowedApps": {
+    "en": "Always-allowed applications",
+    "tr": "Her zaman izin verilen uygulamalar"
+   },
+   "applicationsTitle": {
+    "en": "Manage applications computer use can access",
+    "tr": "Bilgisayar kullanımının erişebileceği uygulamaları yönetin"
+   },
+   "blockedApps": {
+    "en": "Applications not allowed",
+    "tr": "İzin verilmeyen uygulamalar"
+   },
+   "noApps": {
+    "en": "No always-allowed or blocked applications.",
+    "tr": "Her zaman izin verilen veya engellenen uygulama yok."
+   },
+   "queryFailed": {
+    "en": "Could not check permissions: {message}",
+    "tr": "İzinler denetlenemedi: {message}"
+   },
+   "retryApproval": {
+    "en": "Allow asking again",
+    "tr": "Yeniden sormaya izin ver"
+   },
+   "revoke": {
+    "en": "Revoke",
+    "tr": "Geri al"
+   },
+   "revoked": {
+    "en": "Application access revoked",
+    "tr": "Uygulama erişimi geri alındı"
+   },
+   "screenRecordingPermission": {
+    "en": "In System Settings, allow {application} to capture application windows.",
+    "tr": "Sistem Ayarları bölümünde {application} uygulamasının uygulama pencerelerini yakalamasına izin verin."
+   },
+   "setupBody": {
+    "en": "computer use is enabled. Before using it, switch to PTC mode and grant Accessibility and Screen Recording permissions. Open the plugin details to complete setup.",
+    "tr": "Bilgisayar kullanımı etkin. Kullanmadan önce PTC moduna geçin ve Erişilebilirlik ile Ekran Kaydı izinlerini verin. Kurulumu tamamlamak için eklenti ayrıntılarını açın."
+   },
+   "setupQueryFailed": {
+    "en": "computer use is enabled, but system permissions could not be checked. Open the plugin details to see the error and retry.",
+    "tr": "Bilgisayar kullanımı etkin, ancak sistem izinleri denetlenemedi. Hatayı görmek ve yeniden denemek için eklenti ayrıntılarını açın."
+   },
+   "standardPrivileges": {
+    "en": "The native component is running with standard user privileges.",
+    "tr": "Yerel bileşen standart kullanıcı ayrıcalıklarıyla çalışıyor."
+   },
+   "title": {
+    "en": "Authorize computer use",
+    "tr": "Bilgisayar kullanımını yetkilendir"
+   },
+   "windowsCaptureUnavailable": {
+    "en": "This Windows session does not support window capture. Check the Windows version and graphics driver, then check again.",
+    "tr": "Bu Windows oturumu pencere yakalamayı desteklemiyor. Windows sürümünü ve grafik sürücüsünü kontrol edip yeniden deneyin."
+   },
+   "windowsInstructions": {
+    "en": "Keep the Windows desktop unlocked. Some input needs the target application in front. Applications running with higher privileges can refuse access.",
+    "tr": "Windows masaüstünün kilidini açık tutun. Bazı girişler hedef uygulamanın önde olmasını gerektirir. Daha yüksek ayrıcalıklarla çalışan uygulamalar erişimi reddedebilir."
+   },
+   "windowsSessionUnknown": {
+    "en": "No interactive Windows desktop was verified. Run DSH in a signed-in desktop session, then check again.",
+    "tr": "Etkileşimli bir Windows masaüstü doğrulanamadı. DSH'yi oturum açılmış bir masaüstü oturumunda çalıştırıp yeniden denetleyin."
+   },
+   "windowsSetupBody": {
+    "en": "Unlock the Windows desktop, then check again. DSH asks before accessing each application.",
+    "tr": "Windows masaüstünün kilidini açın ve yeniden denetleyin. DSH her uygulamaya erişmeden önce sorar."
+   },
+   "windowsSetupTitle": {
+    "en": "Check Windows desktop access",
+    "tr": "Windows masaüstü erişimini denetle"
+   }
+  },
+  "deepseekChatImport": {
+   "dialog.title": {
+    "en": "Import DeepSeek chat history",
+    "tr": "DeepSeek sohbet geçmişini içe aktar"
+   },
+   "dialog.workspace": {
+    "en": "Workspace",
+    "tr": "Çalışma alanı"
+   },
+   "result.imported.one": {
+    "en": "Imported {count} session into the {name} workspace.",
+    "tr": "{count} oturum {name} çalışma alanına içe aktarıldı."
+   },
+   "result.imported.other": {
+    "en": "Imported {count} sessions into the {name} workspace.",
+    "tr": "{count} oturum {name} çalışma alanına içe aktarıldı."
+   }
+  },
+  "deliverables": {
+   "row.inspect": {
+    "en": "Inspect call",
+    "tr": "Çağrıyı incele"
+   }
+  },
+  "forgePanel": {
+   "changes.local.viewAria": {
+    "en": "View the changes of this Session: {count} files, {added} lines added, {deleted} lines deleted",
+    "tr": "Bu oturumun değişikliklerini görüntüle: {count} dosya, {added} satır eklendi, {deleted} satır silindi"
+   },
+   "diff.openFileInBrowser": {
+    "en": "View file in browser",
+    "tr": "Dosyayı tarayıcıda görüntüle"
+   },
+   "diff.viewInBrowser": {
+    "en": "View in browser",
+    "tr": "Tarayıcıda görüntüle"
+   },
+   "review.browserDrafts": {
+    "en": "{count} comment drafts are saved only in this browser, not in your pending GitHub review. Add them to the review or delete them first.",
+    "tr": "{count} yorum taslağı yalnızca bu tarayıcıda kayıtlı, bekleyen GitHub incelemenizde değil. Önce bunları incelemeye ekleyin veya silin."
+   },
+   "review.published": {
+    "en": "Published to GitHub",
+    "tr": "GitHub'da yayımlandı"
+   },
+   "review.recheck": {
+    "en": "View on GitHub",
+    "tr": "GitHub'da görüntüle"
+   },
+   "review.stale": {
+    "en": "The PR has new commits. Refresh and select the comment lines again.",
+    "tr": "PR'da yeni commit'ler var. Yenileyin ve yorum satırlarını yeniden seçin."
+   },
+   "review.unknown": {
+    "en": "The submission outcome is unknown. Check GitHub before publishing again.",
+    "tr": "Gönderim sonucu bilinmiyor. Yeniden yayımlamadan önce GitHub'ı kontrol edin."
+   },
+   "signin.title": {
+    "en": "Sign in to {host} to show change request status",
+    "tr": "Değişiklik isteği durumunu göstermek için {host} üzerinde oturum açın"
+   },
+   "signin.unavailable": {
+    "en": "Change requests on {host} could not be read: {message}",
+    "tr": "{host} üzerindeki değişiklik istekleri okunamadı: {message}"
+   },
+   "thread.loadFailed": {
+    "en": "Could not read GitHub threads: {message}",
+    "tr": "GitHub ileti dizileri okunamadı: {message}"
+   },
+   "thread.openAll": {
+    "en": "View on GitHub",
+    "tr": "GitHub'da görüntüle"
+   },
+   "thread.openOnHost": {
+    "en": "View on GitHub",
+    "tr": "GitHub'da görüntüle"
+   },
+   "thread.writeFailed": {
+    "en": "GitHub did not apply this: {message}",
+    "tr": "GitHub bunu uygulamadı: {message}"
+   },
+   "thread.writeStale": {
+    "en": "The PR has new commits. The threads are read again at the new head; check them, then retry.",
+    "tr": "PR'da yeni commit'ler var. İleti dizileri yeni HEAD üzerinden yeniden okunuyor; kontrol edip yeniden deneyin."
+   },
+   "thread.writeUnknown": {
+    "en": "Could not confirm whether GitHub applied this. The threads are being read again; check them before retrying.",
+    "tr": "GitHub'ın bunu uygulayıp uygulamadığı doğrulanamadı. İleti dizileri yeniden okunuyor; yeniden denemeden önce kontrol edin."
+   },
+   "toast.promptFailed": {
+    "en": "The message could not be sent",
+    "tr": "Mesaj gönderilemedi"
+   },
+   "viewed.hintHost": {
+    "en": "Saved on GitHub · Press V to toggle the current file",
+    "tr": "GitHub'a kaydedildi · Geçerli dosyanın görüntülendi işaretini değiştirmek için V tuşuna basın"
+   },
+   "viewed.readFailed": {
+    "en": "Could not read viewed files from GitHub, so files cannot be marked: {message}",
+    "tr": "Görüntülenen dosyalar GitHub'dan okunamadığından dosyalar işaretlenemiyor: {message}"
+   },
+   "viewed.saving": {
+    "en": "Saving to GitHub…",
+    "tr": "GitHub'a kaydediliyor…"
+   },
+   "viewed.syncFailed": {
+    "en": "Could not save the viewed mark to GitHub: {message}",
+    "tr": "Görüntülendi işareti GitHub'a kaydedilemedi: {message}"
+   },
+   "viewed.syncStale": {
+    "en": "The PR has new commits, so the viewed mark was not saved. Refresh and mark the file again.",
+    "tr": "PR'da yeni commit'ler olduğu için görüntülendi işareti kaydedilmedi. Yenileyip dosyayı yeniden işaretleyin."
+   },
+   "viewed.unavailable": {
+    "en": "Could not read viewed files from GitHub",
+    "tr": "Görüntülenen dosyalar GitHub'dan okunamadı"
+   }
+  },
+  "liveshare": {
+   "dialog.identity.loginWaiting": {
+    "en": "Finish signing in in the window that opened.",
+    "tr": "Açılan pencerede oturum açmayı tamamlayın."
+   }
+  },
+  "pluginManager": {
+   "infoDescription": {
+    "en": "Configure official plugins and install or manage other plugins here. View the built-in plugin list and runtime status in Settings → Built-in plugins.",
+    "tr": "Resmî eklentileri yapılandırın ve diğer eklentileri buradan yükleyin veya yönetin. Yerleşik eklenti listesini ve çalışma zamanı durumunu Ayarlar → Yerleşik eklentiler bölümünde görüntüleyin."
+   },
+   "reasonUnsupportedPlatform": {
+    "en": "This plugin does not support the operating system running DSH.",
+    "tr": "Bu eklenti DSH'yi çalıştıran işletim sistemini desteklemiyor."
+   }
+  },
+  "pluginMarket": {
+   "sourceUrl": {
+    "en": "Index URL",
+    "tr": "Dizin URL'si"
+   },
+   "sourcesDescription": {
+    "en": "A plugin index is published as the URL of one index file. Discover browses the indexes listed here.",
+    "tr": "Bir eklenti dizini tek bir dizin dosyasının URL'si olarak yayımlanır. Keşfet, burada listelenen dizinlere göz atar."
+   }
+  },
+  "settings": {
+   "desktop.channel.nightly": {
+    "en": "Development",
+    "tr": "Geliştirme"
+   },
+   "desktop.update.configuration.channel": {
+    "en": "Updates paused: channel must be nightly or stable",
+    "tr": "Güncellemeler duraklatıldı: kanal nightly veya stable olmalıdır"
+   }
+  },
+  "settings.agentPreset": {
+   "guideCordisExplanation": {
+    "en": "### What you can create\n\nCreator mode includes the standard task tools and adds runtime inspection. Standard and Creator share the dsh-doc guidance for plugin and preset development. The agent can create a plugin that adds a capability or UI, or a preset that combines tools and prompts for a particular job.\n\n### Plugins and modes\n\nA plugin adds capabilities to DSH, such as a tool, a service connection, or a UI entry. A mode is an agent preset that selects tools and defines how the agent works in a task. A plugin can be included in a custom preset.\n\n### How the result takes effect\n\nAsk the agent to install and verify the result, not just generate source code. A plugin may load immediately or require a restart, depending on what it changes. A newly created preset is selected when starting a new task.",
+    "tr": "### Neler oluşturabilirsiniz\n\nOluşturucu modu standart görev araçlarını içerir ve çalışma zamanı incelemesini ekler. Standart ve Oluşturucu, eklenti ve ön ayar geliştirme için dsh-doc rehberliğini paylaşır. Ajan, bir yetenek veya arayüz ekleyen bir eklenti ya da belirli bir iş için araçları ve istemleri birleştiren bir ön ayar oluşturabilir.\n\n### Eklentiler ve modlar\n\nBir eklenti DSH'ye araç, hizmet bağlantısı veya arayüz girişi gibi yetenekler ekler. Bir mod, araçları seçen ve ajanın bir görevde nasıl çalışacağını tanımlayan bir ajan ön ayarıdır. Bir eklenti özel bir ön ayara dahil edilebilir.\n\n### Sonuç nasıl yürürlüğe girer\n\nAjandan yalnızca kaynak kodu üretmesini değil, sonucu kurup doğrulamasını da isteyin. Bir eklenti, neyi değiştirdiğine bağlı olarak hemen yüklenebilir veya yeniden başlatma gerektirebilir. Yeni oluşturulan bir ön ayar yeni görev başlatırken seçilir."
+   },
+   "guidePtcExplanation": {
+    "en": "### How tools are called\n\nPTC means Programmatic Tool Calling. In this built-in preset, the agent uses run_code to write a TypeScript program that calls tools through a generated SDK. The program can use loops, conditions, error handling, and concurrent calls where appropriate.\n\n### What reaches the model\n\nTool results first reach the program, which can filter and combine them. The model receives what the program prints or returns; image results are attached separately. Nested tool calls are still recorded and remain subject to tool permissions.\n\n### Compared with Standard mode\n\nBoth modes can handle coding and batch tasks. Standard mode exposes individual tools directly; PTC organizes tool calls in code. The current PTC preset leaves the workflow and plugin management tools disabled. Speed and token use depend on the task and how the program handles its results.",
+    "tr": "### Araçlar nasıl çağrılır\n\nPTC, Programmatic Tool Calling kısaltmasıdır. Bu yerleşik ön ayarda ajan, araçları oluşturulmuş bir SDK üzerinden çağıran bir TypeScript programı yazmak için run_code kullanır. Program, uygun yerlerde döngüler, koşullar, hata işleme ve eşzamanlı çağrılar kullanabilir.\n\n### Modele neler ulaşır\n\nAraç sonuçları önce programa ulaşır; program bunları filtreleyip birleştirebilir. Model, programın yazdırdığı veya döndürdüğü çıktıyı alır; görüntü sonuçları ayrı olarak eklenir. İç içe araç çağrıları yine de kaydedilir ve araç izinlerine tabi kalır.\n\n### Standart modla karşılaştırma\n\nHer iki mod da kodlama ve toplu görevlerle başa çıkabilir. Standart mod tek tek araçları doğrudan sunar; PTC araç çağrılarını kod içinde düzenler. Mevcut PTC ön ayarı iş akışı ve eklenti yönetimi araçlarını devre dışı bırakır. Hız ve token kullanımı, göreve ve programın sonuçlarını nasıl işlediğine bağlıdır."
+   },
+   "guideStandardExplanation": {
+    "en": "### How it works\n\nThe agent calls tools directly to read and edit files, search, and run terminal commands. It includes Skills, planning, goals, subagents, workflows, plugin management, and context compaction.\n\nFor questions about DSH and plugin or preset work you request, the dsh-doc skill guides the agent to the installed documentation and source. Its instructions load only when requested or relevant; loading it does not change files, tools, or the profile.\n\n### When to choose it\n\nStart here for everyday coding, file work, and research. Standard mode can also write scripts and process files in batches. PTC changes how tool calls are organized; it is not required for batch tasks.",
+    "tr": "### Nasıl çalışır\n\nAjan, dosyaları okumak ve düzenlemek, arama yapmak ve terminal komutları çalıştırmak için araçları doğrudan çağırır. Beceriler, planlama, hedefler, alt ajanlar, iş akışları, eklenti yönetimi ve bağlam sıkıştırma içerir.\n\nDSH ile ilgili sorularda ve istediğiniz eklenti veya ön ayar çalışmalarında dsh-doc becerisi, ajanı kurulu belgelere ve kaynak koduna yönlendirir. Yönergeleri yalnızca istendiğinde veya ilgili olduğunda yüklenir; yüklenmesi dosyaları, araçları veya profili değiştirmez.\n\n### Ne zaman seçmeli\n\nGünlük kodlama, dosya çalışmaları ve araştırma için buradan başlayın. Standart mod ayrıca betik yazabilir ve dosyaları toplu olarak işleyebilir. PTC, araç çağrılarının nasıl düzenlendiğini değiştirir; toplu görevler için gerekli değildir."
+   }
+  },
+  "settings.models": {
+   "customized": {
+    "en": "Customized settings",
+    "tr": "Özelleştirilmiş ayarlar"
+   },
+   "modelReasoningHelpText": {
+    "en": "The API value is sent in the request's reasoning-effort field, such as OpenAI's reasoning_effort. It defaults to the level name; where the model provider's API documentation specifies a different value, follow it. Off turns reasoning off and needs no value; a value already written in the configuration is kept and sent.",
+    "tr": "API değeri, isteğin reasoning-effort alanında gönderilir (ör. OpenAI'nın reasoning_effort alanı). Varsayılan olarak düzeyin adı kullanılır; sağlayıcının API belgeleri farklı bir değer belirtiyorsa ona uyun. Off akıl yürütmeyi kapatır ve bir değer gerektirmez; yapılandırmada zaten yazılı olan değer korunur ve gönderilir."
+   },
+   "modelReasoningLevelsOnly": {
+    "en": "This API protocol accepts only the minimal, low, medium, and high levels, each with its level name as the API value. Change or remove the other levels.",
+    "tr": "Bu API protokolü yalnızca minimal, low, medium ve high düzeylerini ve her biri için API değeri olarak kendi düzey adını kabul eder. Diğer düzeyleri değiştirin veya kaldırın."
+   },
+   "modelsCustomized": {
+    "en": "Customized model catalog",
+    "tr": "Özelleştirilmiş model kataloğu"
+   },
+   "modelsInherited": {
+    "en": "Using the adapter defaults",
+    "tr": "Bağdaştırıcı varsayılanları kullanılıyor"
+   }
+  },
+  "settings.permission": {
+   "title": {
+    "en": "Permission",
+    "tr": "İzin"
+   }
+  },
+  "settings.sessionLog": {
+   "title": {
+    "en": "Upload Session Log when using the official model API",
+    "tr": "Resmî model API'si kullanılırken oturum günlüğünü yükle"
+   }
+  },
+  "settings.subagent": {
+   "subagentModelSelectionChoose": {
+    "en": "When enabled, agents can choose a provider, model, and reasoning effort for each Subagent from the authorized models below. Applies only to new sessions.",
+    "tr": "Etkinleştirildiğinde ajanlar, aşağıdaki yetkili modellerden her alt ajan için bir sağlayıcı, model ve akıl yürütme düzeyi seçebilir. Yalnızca yeni oturumlarda geçerlidir."
+   }
+  },
+  "sidebarTerminal": {
+   "badge.agentHint": {
+    "en": "Opened by the agent. Typing here takes over; the agent can then only read it.",
+    "tr": "Ajan tarafından açıldı. Buraya yazmak kontrolü devralır; ajan bundan sonra yalnızca okuyabilir."
+   }
+  }
+ },
+ "0.2.1": {
+  "agent-team": {
+   "failure": {
+    "en": "Invalid persisted Team record: {message}",
+    "tr": "Kayıtlı Ekip kaydı geçersiz: {message}"
+   },
+   "loading": {
+    "en": "Loading Team…",
+    "tr": "Ekip yükleniyor…"
+   },
+   "trigger": {
+    "en": "Agent Team",
+    "tr": "Ajan Ekibi"
+   },
+   "unavailable": {
+    "en": "Team is unavailable",
+    "tr": "Ekip kullanılamıyor"
+   }
+  },
+  "conversation": {
+   "detail.schedule.count": {
+    "en": "{count} reminders",
+    "tr": "{count} hatırlatıcı"
+   },
+   "detail.schedule.empty": {
+    "en": "No reminders",
+    "tr": "Hatırlatıcı yok"
+   },
+   "detail.wait.title": {
+    "en": "Subagent activity",
+    "tr": "Alt ajan etkinliği"
+   },
+   "tool.title.createSchedule": {
+    "en": "Create reminder",
+    "tr": "Hatırlatıcı oluştur"
+   },
+   "tool.title.deleteSchedule": {
+    "en": "Delete reminder",
+    "tr": "Hatırlatıcı sil"
+   },
+   "tool.title.listSchedules": {
+    "en": "List reminders",
+    "tr": "Hatırlatıcıları listele"
+   },
+   "tool.title.updateSchedule": {
+    "en": "Update reminder",
+    "tr": "Hatırlatıcıyı güncelle"
+   },
+   "tool.title.waitAgent": {
+    "en": "Wait for subagent",
+    "tr": "Alt ajanı bekle"
+   }
+  },
+  "cotTranslation": {
+   "deepseekAccount": {
+    "en": "DeepSeek Flash — Account (paid)",
+    "tr": "DeepSeek Flash — Hesap (ücretli)"
+   },
+   "deepseekOfficial": {
+    "en": "DeepSeek Flash — Official API (paid)",
+    "tr": "DeepSeek Flash — Resmî API (ücretli)"
+   },
+   "paidNotice": {
+    "en": "Each uncached fragment sends a separate paid DeepSeek Flash request through the selected account or Official API credentials. Reopening reasoning reuses saved results; changing the provider, language, source text, or request settings may send a new paid request.",
+    "tr": "Önbelleğe alınmamış her parça, seçilen hesap veya Resmî API kimlik bilgileri üzerinden ayrı bir ücretli DeepSeek Flash isteği gönderir. Akıl yürütme yeniden açıldığında kaydedilmiş sonuçlar tekrar kullanılır; sağlayıcı, dil, kaynak metin veya istek ayarlarını değiştirmek yeni bir ücretli istek gönderebilir."
+   },
+   "providerUnavailable": {
+    "en": "This provider is unavailable. Configure your DeepSeek account or Official API provider, or choose an available service.",
+    "tr": "Bu sağlayıcı kullanılamıyor. DeepSeek hesabınızı veya Resmî API sağlayıcınızı yapılandırın ya da kullanılabilir bir hizmet seçin."
+   }
+  },
+  "inspectorPanel": {
+   "frameTitle": {
+    "en": "NodeJS Inspector",
+    "tr": "NodeJS Inspector"
+   },
+   "resize": {
+    "en": "Resize NodeJS Inspector panel",
+    "tr": "NodeJS Inspector panelini yeniden boyutlandır"
+   },
+   "title": {
+    "en": "NodeJS Inspector",
+    "tr": "NodeJS Inspector"
+   },
+   "toggle": {
+    "en": "Toggle NodeJS Inspector",
+    "tr": "NodeJS Inspector'ı aç/kapat"
+   }
+  },
+  "pluginManager": {
+   "installFailureGeneric": {
+    "en": "Something went wrong during the install; the details say what",
+    "tr": "Kurulum sırasında bir sorun oluştu; ayrıntılar nedenini gösterir"
+   },
+   "installUpgradeNotice": {
+    "en": "On-demand Official plugins offer Update when their version differs from DSH. To update other plugins, uninstall and reinstall them.",
+    "tr": "İsteğe bağlı Resmî eklentiler, sürümleri DSH'den farklı olduğunda Güncelle seçeneğini sunar. Diğer eklentileri güncellemek için kaldırıp yeniden yükleyin."
+   }
+  },
+  "pluginMarket": {
+   "emptyDescription": {
+    "en": "Add a plugin market index to browse and install its plugins here.",
+    "tr": "Eklentilerine göz atmak ve yüklemek için bir eklenti pazarı dizini ekleyin."
+   },
+   "emptyTitle": {
+    "en": "No plugin markets yet",
+    "tr": "Henüz eklenti pazarı yok"
+   },
+   "factMarket": {
+    "en": "Plugin market",
+    "tr": "Eklenti pazarı"
+   },
+   "marketMenu": {
+    "en": "Switch plugin market, currently {market}",
+    "tr": "Eklenti pazarını değiştir, geçerli: {market}"
+   },
+   "sourcesDescription": {
+    "en": "A plugin market is published as the URL of one index file. Discover browses the indexes listed here.",
+    "tr": "Bir eklenti pazarı tek bir dizin dosyasının URL'si olarak yayımlanır. Keşfet, burada listelenen dizinlere göz atar."
+   }
+  },
+  "question": {
+   "reply.label": {
+    "en": "Reply to earlier pending questions",
+    "tr": "Önceki bekleyen soruları yanıtla"
+   }
+  },
+  "schedule.catalog": {
+   "delete.label": {
+    "en": "Delete reminder: {title}",
+    "tr": "Hatırlatıcıyı sil: {title}"
+   },
+   "frequency.cron": {
+    "en": "Cron {expression} ({timeZone})",
+    "tr": "Cron {expression} ({timeZone})"
+   },
+   "frequency.cronLocal": {
+    "en": "Cron {expression}",
+    "tr": "Cron {expression}"
+   },
+   "list.aria": {
+    "en": "Active reminders",
+    "tr": "Etkin hatırlatıcılar"
+   },
+   "list.error": {
+    "en": "Could not load reminders.",
+    "tr": "Hatırlatıcılar yüklenemedi."
+   },
+   "list.loading": {
+    "en": "Loading reminders…",
+    "tr": "Hatırlatıcılar yükleniyor…"
+   },
+   "list.open": {
+    "en": "Open reminder details: {title}",
+    "tr": "Hatırlatıcı ayrıntılarını aç: {title}"
+   },
+   "mark.aria": {
+    "en": "{count} scheduled tasks",
+    "tr": "{count} zamanlanmış görev"
+   },
+   "trigger.label": {
+    "en": "Reminders",
+    "tr": "Hatırlatıcılar"
+   },
+   "trigger.one": {
+    "en": "{count} reminder",
+    "tr": "{count} hatırlatıcı"
+   },
+   "trigger.other": {
+    "en": "{count} reminders",
+    "tr": "{count} hatırlatıcı"
+   }
+  },
+  "schedule.manager": {
+   "detail.openSession": {
+    "en": "Linked session: open original session",
+    "tr": "Bağlı oturum: orijinal oturumu aç"
+   },
+   "detail.openSessionTitle": {
+    "en": "Linked session {title}: open original session",
+    "tr": "Bağlı oturum {title}: orijinal oturumu aç"
+   },
+   "detail.sessionArchived": {
+    "en": "The original session is archived.",
+    "tr": "Orijinal oturum arşivlenmiş."
+   },
+   "detail.sessionLoading": {
+    "en": "Loading original session information.",
+    "tr": "Orijinal oturum bilgileri yükleniyor."
+   },
+   "detail.sessionUnavailable": {
+    "en": "The original session is unavailable.",
+    "tr": "Orijinal oturum kullanılamıyor."
+   },
+   "frequency.cron": {
+    "en": "Cron {expression} ({timeZone})",
+    "tr": "Cron {expression} ({timeZone})"
+   },
+   "frequency.cronLocal": {
+    "en": "Cron {expression}",
+    "tr": "Cron {expression}"
+   },
+   "list.emptyInactive": {
+    "en": "No inactive automation tasks",
+    "tr": "Etkin olmayan otomasyon görevi yok"
+   },
+   "rule.cancel": {
+    "en": "Cancel",
+    "tr": "İptal"
+   },
+   "rule.invalidTitle": {
+    "en": "Enter a task name of at most 120 characters.",
+    "tr": "En fazla 120 karakterlik bir görev adı girin."
+   }
+  },
+  "session-inspector": {
+   "object.accessor": {
+    "en": "[Getter / Setter, not evaluated]",
+    "tr": "[Getter / Setter, değerlendirilmedi]"
+   },
+   "object.groupData": {
+    "en": "Group Data",
+    "tr": "Grup Verisi"
+   },
+   "object.nodeData": {
+    "en": "Node Data",
+    "tr": "Düğüm Verisi"
+   },
+   "object.stepData": {
+    "en": "Step Data",
+    "tr": "Adım Verisi"
+   },
+   "object.turnData": {
+    "en": "Turn Data",
+    "tr": "Tur Verisi"
+   },
+   "picker.instructions": {
+    "en": "Hover in the main Chat to preview, then click to select. Esc cancels.",
+    "tr": "Önizlemek için ana Sohbet üzerinde gezinin, seçmek için tıklayın. Esc iptal eder."
+   },
+   "picker.noChat": {
+    "en": "Open this Session in the main Chat before picking.",
+    "tr": "Seçim yapmadan önce bu oturumu ana Sohbet içinde açın."
+   },
+   "picker.pick": {
+    "en": "Pick an element in Chat View",
+    "tr": "Sohbet Görünümünde bir öğe seçin"
+   },
+   "tab.title": {
+    "en": "Session Log",
+    "tr": "Oturum Günlüğü"
+   },
+   "table.latest": {
+    "en": "Follow Latest",
+    "tr": "En Sonu İzle"
+   },
+   "view.chatNode": {
+    "en": "Chat Group",
+    "tr": "Sohbet Grubu"
+   },
+   "view.sessionLog": {
+    "en": "Raw Log",
+    "tr": "Ham Günlük"
+   }
+  },
+  "session-log-download": {
+   "dialog.preparingDescription": {
+    "en": "Preparing a ZIP containing this Session, its sub-Sessions, and attachments.",
+    "tr": "Bu oturumu, alt oturumlarını ve eklerini içeren bir ZIP hazırlanıyor."
+   }
+  },
+  "settings.agentPreset": {
+   "guideCordisExplanation": {
+    "en": "### What you can create\n\nCreator mode includes the standard task tools plus runtime inspection, persistent plugin management, and guidance for authoring Cordis plugins and agent presets. It can create a plugin that adds a capability or UI, or a preset that combines tools and prompts for a particular job.\n\n### Plugins and modes\n\nA plugin adds capabilities to DSH, such as a tool, a service connection, or a UI entry. A mode is an agent preset that selects tools and defines how the agent works in a task. A plugin can be included in a custom preset.\n\n### How the result takes effect\n\nAsk the agent to install and verify the result, not just generate source code. A plugin may load immediately or require a restart, depending on what it changes. A newly created preset is selected when starting a new task.",
+    "tr": "### Neler oluşturabilirsiniz\n\nOluşturucu modu standart görev araçlarına ek olarak çalışma zamanı incelemesi, kalıcı eklenti yönetimi ve Cordis eklentileri ile ajan ön ayarları yazma rehberliği içerir. Bir yetenek veya arayüz ekleyen bir eklenti ya da belirli bir iş için araçları ve istemleri birleştiren bir ön ayar oluşturabilir.\n\n### Eklentiler ve modlar\n\nBir eklenti DSH'ye araç, hizmet bağlantısı veya arayüz girişi gibi yetenekler ekler. Bir mod, araçları seçen ve ajanın bir görevde nasıl çalışacağını tanımlayan bir ajan ön ayarıdır. Bir eklenti özel bir ön ayara dahil edilebilir.\n\n### Sonuç nasıl yürürlüğe girer\n\nAjandan yalnızca kaynak kodu üretmesini değil, sonucu kurup doğrulamasını da isteyin. Bir eklenti, neyi değiştirdiğine bağlı olarak hemen yüklenebilir veya yeniden başlatma gerektirebilir. Yeni oluşturulan bir ön ayar yeni görev başlatırken seçilir."
+   },
+   "guidePtcExplanation": {
+    "en": "### How tools are called\n\nPTC means Programmatic Tool Calling. In this built-in preset, the agent uses run_code to write a TypeScript program that calls tools through a generated SDK. The program can use loops, conditions, error handling, and concurrent calls where appropriate.\n\n### What reaches the model\n\nTool results first reach the program, which can filter and combine them. The model receives what the program prints or returns; image results are attached separately. Nested tool calls are still recorded and remain subject to tool permissions.\n\n### Compared with Standard mode\n\nBoth modes can handle coding and batch tasks. Standard mode exposes individual tools directly; PTC organizes tool calls in code. The current PTC preset leaves the workflow tool disabled. Speed and token use depend on the task and how the program handles its results.",
+    "tr": "### Araçlar nasıl çağrılır\n\nPTC, Programmatic Tool Calling kısaltmasıdır. Bu yerleşik ön ayarda ajan, araçları oluşturulmuş bir SDK üzerinden çağıran bir TypeScript programı yazmak için run_code kullanır. Program, uygun yerlerde döngüler, koşullar, hata işleme ve eşzamanlı çağrılar kullanabilir.\n\n### Modele neler ulaşır\n\nAraç sonuçları önce programa ulaşır; program bunları filtreleyip birleştirebilir. Model, programın yazdırdığı veya döndürdüğü çıktıyı alır; görüntü sonuçları ayrı olarak eklenir. İç içe araç çağrıları yine de kaydedilir ve araç izinlerine tabi kalır.\n\n### Standart modla karşılaştırma\n\nHer iki mod da kodlama ve toplu görevlerle başa çıkabilir. Standart mod tek tek araçları doğrudan sunar; PTC araç çağrılarını kod içinde düzenler. Mevcut PTC ön ayarı iş akışı aracını devre dışı bırakır. Hız ve token kullanımı, göreve ve programın sonuçlarını nasıl işlediğine bağlıdır."
+   },
+   "guideStandardExplanation": {
+    "en": "### How it works\n\nThe agent calls tools directly to read and edit files, search, and run terminal commands. It includes Skills, planning, goals, subagents, workflows, and context compaction.\n\n### When to choose it\n\nStart here for everyday coding, file work, and research. Standard mode can also write scripts and process files in batches. PTC changes how tool calls are organized; it is not required for batch tasks.",
+    "tr": "### Nasıl çalışır\n\nAjan, dosyaları okumak ve düzenlemek, arama yapmak ve terminal komutları çalıştırmak için araçları doğrudan çağırır. Beceriler, planlama, hedefler, alt ajanlar, iş akışları ve bağlam sıkıştırma içerir.\n\n### Ne zaman seçmeli\n\nGünlük kodlama, dosya çalışmaları ve araştırma için buradan başlayın. Standart mod ayrıca betik yazabilir ve dosyaları toplu olarak işleyebilir. PTC, araç çağrılarının nasıl düzenlendiğini değiştirir; toplu görevler için gerekli değildir."
+   }
+  },
+  "settings.models": {
+   "addCustomHint": {
+    "en": "Connect a relay, a self-hosted server, or any other OpenAI- or Anthropic-compatible endpoint by its base URL, protocol, and models.",
+    "tr": "Temel URL, protokol ve modellerle bir aktarıcıya, kendi barındırdığınız bir sunucuya veya OpenAI ya da Anthropic uyumlu başka herhangi bir uç noktaya bağlanın."
+   },
+   "fetchAdopt": {
+    "en": "Add selected",
+    "tr": "Seçilenleri ekle"
+   },
+   "fetchDescription": {
+    "en": "These are the models this provider has available. Choose the ones to add.",
+    "tr": "Bu sağlayıcının sunduğu modeller aşağıdadır. Eklenecekleri seçin."
+   },
+   "fetchTitle": {
+    "en": "Choose models to add",
+    "tr": "Eklenecek modelleri seçin"
+   }
+  },
+  "settings.webSearch": {
+   "baseUrl": {
+    "en": "Messages API base URL",
+    "tr": "Messages API temel URL'si"
+   },
+   "baseUrlHint": {
+    "en": "Include the API prefix, such as https://api.deepseek.com/anthropic/v1. The provider appends /messages. Leave blank to restore the default.",
+    "tr": "API önekini ekleyin, örneğin https://api.deepseek.com/anthropic/v1. Sağlayıcı /messages ekler. Varsayılanı geri yüklemek için boş bırakın."
+   },
+   "countHint": {
+    "en": "Results returned per query: an integer from 1 to 50, default 10. This controls result count, not search calls. web_search keeps no more sources than its own result limit.",
+    "tr": "Sorgu başına dönen sonuçlar: 1 ile 50 arasında tam sayı, varsayılan 10. Bu ayar arama çağrısı sayısını değil, sonuç sayısını denetler. web_search kendi sonuç sınırından fazla kaynak tutmaz."
+   },
+   "description": {
+    "en": "Set up the DeepSeek search provider.",
+    "tr": "DeepSeek arama sağlayıcısını kurun."
+   },
+   "maxUses": {
+    "en": "Max searches per request",
+    "tr": "İstek başına en fazla arama"
+   },
+   "maxUsesHint": {
+    "en": "How many searches the auxiliary model may run within one Messages request. Applies only to the Messages API.",
+    "tr": "Yardımcı modelin tek bir Messages isteğinde kaç arama yapabileceği. Yalnızca Messages API için geçerlidir."
+   },
+   "title": {
+    "en": "Web search",
+    "tr": "Web araması"
+   }
+  }
+ },
+ "0.2.0": {
+  "chat": {
+   "chat.deepDiving": {
+    "en": "Deep diving...",
+    "tr": "Derinlemesine inceleniyor..."
+   },
+   "chat.deepDivingFor": {
+    "en": "Deep diving for {duration}...",
+    "tr": "Derinlemesine inceleme: {duration}..."
+   },
+   "message.turnProcess.took": {
+    "en": "Took {duration}",
+    "tr": "{duration} sürdü"
+   },
+   "message.turnProcess.worked": {
+    "en": "Worked",
+    "tr": "Çalışıldı"
+   }
+  },
+  "conversation": {
+   "tool.preparing.content": {
+    "en": "Preparing content {kilobytes}KB",
+    "tr": "İçerik hazırlanıyor {kilobytes}KB"
+   }
+  },
+  "pluginManager": {
+   "bundlesTitle": {
+    "en": "Installed",
+    "tr": "Yüklü"
+   },
+   "installDoneRestart": {
+    "en": "Installed; it loads at the next start.",
+    "tr": "Kuruldu; bir sonraki başlatmada yüklenir."
+   },
+   "installGuideIdTitle": {
+    "en": "Package name",
+    "tr": "Paket adı"
+   },
+   "installProblemInstalled": {
+    "en": "This plugin is already installed",
+    "tr": "Bu eklenti zaten yüklü"
+   },
+   "reasonIncompatibleVersion": {
+    "en": "{plugin} is incompatible with DSH {runtime} (requires {peers}); running it may cause crashes or data loss. Install a plugin version compatible with this DSH.",
+    "tr": "{plugin}, DSH {runtime} ile uyumsuz ({peers} gerektirir); çalıştırmak çökmelere veya veri kaybına yol açabilir. Bu DSH ile uyumlu bir eklenti sürümü yükleyin."
+   },
+   "restartNotice": {
+    "en": "The change takes effect at the next start",
+    "tr": "Değişiklik bir sonraki başlatmada geçerli olur"
+   }
+  },
+  "schedule.manager": {
+   "detail.records": {
+    "en": "Delivery records",
+    "tr": "Teslimat kayıtları"
+   }
+  },
+  "settings": {
+   "developerTools.description": {
+    "en": "Shows trajectory, code diffs, and Agent preset switching in new chats",
+    "tr": "Yeni sohbetlerde Trajectory, kod farkları ve ajan ön ayarı değiştirmeyi gösterir"
+   },
+   "developerTools.title": {
+    "en": "Coding Tools",
+    "tr": "Kodlama Araçları"
+   }
+  },
+  "settings.account": {
+   "onboardingNoCreditDescription": {
+    "en": "DeepSeek Harness can’t start new tasks without credits. You can add them later in Profile → Accounts.",
+    "tr": "DeepSeek Harness kredi olmadan yeni görev başlatamaz. Daha sonra Profil → Hesaplar bölümünden ekleyebilirsiniz."
+   },
+   "onboardingSkipDescription": {
+    "en": "You can change how progress, performance, and usage are displayed, or enable Coding Tools, anytime in Profile → General Settings.",
+    "tr": "İlerleme, performans ve kullanımın nasıl gösterileceğini veya Kodlama Araçları'nı istediğiniz zaman Profil → Genel Ayarlar bölümünden değiştirebilirsiniz."
+   }
+  },
+  "settings.agentPreset": {
+   "guideMinimalExplanation": {
+    "en": "### What is included\n\nOne persistent shell tool and a fixed system prompt. The built-in preset does not load Skills, planning, context compaction, or the standard runtime context.\n\n### When to choose it\n\nUse it as a baseline for experiments and comparisons. It can still read files and execute scripts through shell commands, but offers fewer built-in ways to manage a long task. Fewer tools does not necessarily make it easier for a beginner.",
+    "tr": "### Neler dahil\n\nTek bir kalıcı kabuk aracı ve sabit bir sistem istemi. Yerleşik ön ayar Beceriler, planlama, bağlam sıkıştırma veya standart çalışma zamanı bağlamını yüklemez.\n\n### Ne zaman seçmeli\n\nDeneyler ve karşılaştırmalar için temel olarak kullanın. Kabuk komutları aracılığıyla yine dosya okuyabilir ve betik çalıştırabilir, ancak uzun bir görevi yönetmek için daha az yerleşik yol sunar. Daha az araç olması yeni başlayanlar için mutlaka daha kolay olduğu anlamına gelmez."
+   },
+   "presetMinimalDescription": {
+    "en": "The agent works using only a terminal tool. Useful for testing and comparing its basic performance.",
+    "tr": "Ajan yalnızca bir terminal aracı kullanarak çalışır. Temel performansını test etmek ve karşılaştırmak için yararlıdır."
+   }
+  },
+  "settings.models": {
+   "baseUrlDefault": {
+    "en": "Provider default",
+    "tr": "Sağlayıcı varsayılanı"
+   },
+   "deepSeekBaseUrl": {
+    "en": "https://api.deepseek.com/anthropic",
+    "tr": "https://api.deepseek.com/anthropic"
+   }
+  },
+  "settings.webSearch": {
+   "baseUrl": {
+    "en": "Endpoint",
+    "tr": "Uç nokta"
+   },
+   "baseUrlHint": {
+    "en": "Leave blank to use the provider default.",
+    "tr": "Sağlayıcı varsayılanını kullanmak için boş bırakın."
+   },
+   "maxUsesHint": {
+    "en": "How many times one request may search before it must answer.",
+    "tr": "Bir isteğin yanıt vermeden önce kaç kez arama yapabileceği."
+   }
+  }
+ }
+}

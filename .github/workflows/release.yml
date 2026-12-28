@@ -28,7 +28,15 @@ jobs:
           node -e "const v=require('./package.json').version; if (process.env.GITHUB_REF_NAME !== 'v'+v) { console.error('tag '+process.env.GITHUB_REF_NAME+' != v'+v); process.exit(1) }"
       - name: Extract the release notes for this version
         run: |
-          node -e "const fs=require('fs');const s=fs.readFileSync('CHANGELOG.md','utf8');const m=s.match(/## [^\n]+\n[\s\S]*?(?=\n## |$)/);if(!m)process.exit(1);fs.writeFileSync('RELEASE_NOTES.md',m[0].trim()+'\n')"
+          node - <<'EOF'
+          const fs = require('fs')
+          const v = require('./package.json').version
+          const s = fs.readFileSync('CHANGELOG.md', 'utf8')
+          const escaped = v.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+          const m = s.match(new RegExp(`(?:^|\\n)(## ${escaped}\\b[\\s\\S]*?)(?=\\n## |$)`))
+          if (!m) { console.error('CHANGELOG.md missing section for ' + v); process.exit(1) }
+          fs.writeFileSync('RELEASE_NOTES.md', m[1].trim() + '\n')
+          EOF
       - name: Build the installable archive
         run: |
           npm pack

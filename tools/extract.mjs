@@ -10,13 +10,14 @@ const args = process.argv.slice(2)
 const rootIndex = args.indexOf('--dsh-root')
 const dshRoot = rootIndex !== -1 ? args[rootIndex + 1] : process.env.DSH_ROOT
 if (!dshRoot) {
-  console.error('usage: node tools/extract.mjs --dsh-root <installed @deepseek-ai/dsh directory> [--apply]')
+  console.error('usage: node tools/extract.mjs --dsh-root <installed @deepseek-ai/dsh directory> [--apply] [--merge]')
   console.error('  (that directory contains node_modules/@deepseek-ai)')
   process.exit(2)
 }
 const PKG_ROOT = path.join(dshRoot, 'node_modules/@deepseek-ai')
 if (!fs.existsSync(PKG_ROOT)) { console.error('not a DSH installation:', dshRoot); process.exit(2) }
 const apply = args.includes('--apply')
+const merge = args.includes('--merge')
 const read = (f) => fs.readFileSync(f, 'utf8')
 
 function walk(dir, out = []) {
@@ -162,7 +163,19 @@ if (problems.length) {
 }
 
 if (apply) {
-  fs.writeFileSync(committedPath, JSON.stringify(inventory, null, 1))
+  let out = inventory
+  if (merge) {
+    out = {}
+    for (const ns of new Set([...Object.keys(committed), ...Object.keys(inventory)])) {
+      const mergedNs = { ...(committed[ns] ?? {}), ...(inventory[ns] ?? {}) }
+      out[ns] = {}
+      for (const k of Object.keys(mergedNs).sort()) out[ns][k] = mergedNs[k]
+    }
+    const sortedOut = {}
+    for (const ns of Object.keys(out).sort()) sortedOut[ns] = out[ns]
+    out = sortedOut
+  }
+  fs.writeFileSync(committedPath, JSON.stringify(out, null, 1) + '\n')
   console.log('data/en-inventory.json updated — translate the reported keys, then: node tools/build.mjs && node tools/audit.mjs')
 }
 process.exit(apply ? 0 : (added.length || changed.length || removed.length ? 1 : 0))

@@ -6,9 +6,10 @@
 
 | Dosya | Rol |
 |---|---|
-| `data/en-inventory.json` | Hedef DSH sürümünün İngilizce metin envanteri (`{ ns: { key: "English" } }`) |
+| `data/en-inventory.json` | Desteklenen DSH sürümlerinin birleşik İngilizce metin envanteri (`{ ns: { key: "English" } }`) |
 | `data/translation-memory.json` | Çeviriler: `{ ns: { key: { en, tr } } }` — **elle düzenlenen yer** |
 | `data/overrides.json` | Terim düzeltmeleri, aynı `{ en, tr }` biçiminde (bellekten öncelikli) |
+| `data/version-overlays.json` | Eski DSH sürümleri (`0.3`, `0.2.2`, `0.2.1`, `0.2.0`) için yer tutucu/metin uyumluluk katmanları |
 
 Bir kaydın `en` alanı, `en-inventory.json` içindeki güncel İngilizce metinle **birebir** eşleşmezse
 o çeviri kullanılmaz (bayat çeviri koruması). Bu yüzden İngilizce metni değiştirdiyseniz `en`
@@ -56,13 +57,13 @@ Tutarlılık için bu kararlara uyun (yeni terim ekliyorsanız PR açıklamasın
 
 Yer tutucular (`{name}`, `{count}`, `{cwd}`) **birebir** korunur; sırası değişebilir.
 Ürün/marka adları (DSH, DeepSeek, Cordis, GitHub, MCP, PTC, VS Code) çevrilmez.
-Türkçe yazımda yüzde işareti sayıdan öncedir: `%{percent}`.
+Türkçe yazımda yüzde işareti sayıdan öncedir: `%{percent}`; kesme işareti için düz ASCII `'` kullanılır.
 
 ## Yeni DSH sürümü
 
 ```sh
-node tools/extract.mjs --dsh-root /yol/dsh     # yeni envanteri çıkarır, farkı raporlar
-node tools/extract.mjs --apply                 # raporu onaylarsanız envanteri günceller
+node tools/extract.mjs --dsh-root /yol/dsh                  # yeni envanteri çıkarır, farkı raporlar
+node tools/extract.mjs --dsh-root /yol/dsh --apply --merge  # çoklu sürüm birleşimini koruyarak envanteri günceller
 node tools/build.mjs && node tools/audit.mjs
 ```
 

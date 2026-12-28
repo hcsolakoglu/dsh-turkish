@@ -18,6 +18,7 @@ const rootIndex = args.indexOf('--dsh-root')
 const dshArgs = [
   ...(rootIndex !== -1 ? ['--dsh-root', args[rootIndex + 1]] : []),
   ...(args.includes('--apply') ? ['--apply'] : []),
+  ...(args.includes('--merge') ? ['--merge'] : []),
 ]
 
 console.log('1/3 extracting the English inventory…')
@@ -28,7 +29,7 @@ if (extractStatus === 2) {
 }
 if (extractStatus === 1) {
   console.error('\nEnvanter ile sözlük arasında fark var: yeni/değişen anahtarları çevir, sonra tekrar çalıştır.')
-  console.error('Envanteri onaylamak için: node tools/extract.mjs --dsh-root <yol> --apply')
+  console.error('Envanteri en güncel DSH sürümüne göre çoklu sürüm birleşimiyle onaylamak için: node tools/extract.mjs --dsh-root <yol> --apply --merge')
   process.exit(1)
 }
 

@@ -8,7 +8,7 @@ indekslemesi (README metni) üzerinden gelir. Aşağıdaki ayarlar bir kez yapı
 ```sh
 cd dsh-turkish
 gh repo create dsh-turkish --public \
-  --description "DeepSeek Harness (DSH) web arayüzü için Türkçe dil paketi — 91 namespace, 5.450 dize. Turkish language pack for DSH." \
+  --description "DeepSeek Harness (DSH 0.2 / 0.3 / 0.4+) web arayüzü için Türkçe dil paketi — 99 namespace, 6.145 dize. Universal Turkish language pack for DSH." \
   --source=. --remote=origin --push
 ```
 
@@ -38,11 +38,11 @@ gh api -X PUT repos/hcsolakoglu/dsh-turkish/topics \
 ## 4) İlk sürüm
 
 ```sh
-git tag v0.1.0
-git push origin v0.1.0
+git tag v0.2.0
+git push origin v0.2.0
 ```
 
-Release iş akışı `dsh-turkish-0.1.0.tgz` ve `SHA256SUMS.txt` dosyalarını yayına ekler.
+Release iş akışı `dsh-turkish-0.2.0.tgz` ve `SHA256SUMS.txt` dosyalarını yayına ekler.
 
 ## 5) Aramada öne çıkma kontrol listesi
 
